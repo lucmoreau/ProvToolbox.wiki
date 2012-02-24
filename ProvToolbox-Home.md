@@ -24,7 +24,7 @@ It is the intent that the schemas, ontologies and grammars are kept in sync with
 Sorry, no binary release yet. You need to checkout the source code and compile, by running
 `mvn clean install`.
 
-In the toolbox subproject, an executable opmconvert will be generated in subdirectory toolbox/target/appassembler/bin/.
+In the toolbox subproject, an executable `opmconvert` will be generated in subdirectory `toolbox/target/appassembler/bin/`.
 
 Instructions can be found in a simple [README](https://github.com/lucmoreau/ProvToolbox/blob/master/toolbox/src/main/resources/README-provconvert.txt).
 

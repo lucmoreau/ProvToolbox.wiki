@@ -9,5 +9,13 @@ This toolbox is used by the author to explore ideas and write examples as the W3
 The design of the PROV toolbox is "schema-driven". From schema, ontology or grammar specifications, Java code is generated automatically, and the converter exploits these Java representations. With this approach, the hope is to reduce human-errors in the conversion process.
 
 # Toolkits
-For the XML representation, the PROV Toolbox relies on JAXB, converting an XML schema into Java beans. 
-For the RDF representation, the PROV Toolbox relies on Sesame/Elmo, converts an OWL ontology into a JAVA API to create and query RDF representations
+* For the XML representation, the PROV Toolbox relies on JAXB, converting a [PROV XML Schema](https://github.com/lucmoreau/ProvToolbox/blob/master/xml/src/main/resources/prov-20120110.xsd) into Java beans. 
+* For the RDF representation, the PROV Toolbox relies on Sesame/Elmo, converting a [PROV OWL Ontology](https://github.com/lucmoreau/ProvToolbox/blob/master/rdf/src/main/resources/ProvenanceOntology.owl) into a JAVA API to create and query RDF representations
+* For the ASN representation, the PROV Toolbox relies on ANTLR, a parser generator converting a [Grammar for PROV-ASN] (https://github.com/lucmoreau/ProvToolbox/blob/master/asn/src/main/antlr3/org/openprovenance/prov/asn/ASN.g)into a Java parser.
+* For the JSON conversion, no code is generated automatically, but a [JSON Schema](https://github.com/lucmoreau/ProvToolbox/blob/master/json/schema/prov-json-schema.js) has been developed.
+
+
+Conversion is by means of a generic traversal class, instantiated for the various kinds of conversion.
+
+It is the intent that the schemas, ontologies and grammars are kept in sync with those developed at the [W3C PROV WG](http://www.w3.org/2011/prov/wiki/Main_Page). However, some delay is inevitable.
+

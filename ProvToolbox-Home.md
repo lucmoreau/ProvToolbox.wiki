@@ -22,7 +22,7 @@ It is the intent that the schemas, ontologies and grammars are kept in sync with
 # Installation
 
 Sorry, no binary release yet. You need to checkout the source code and compile, by running
-`mvn clean install`.
+`mvn clean install`.  Note that the mvn build patches some generated files and assumes that unix utilities such as `sed` are in path.
 
 In the toolbox subproject, an executable `opmconvert` will be generated in subdirectory `toolbox/target/appassembler/bin/`.
 

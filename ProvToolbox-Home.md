@@ -19,3 +19,16 @@ Conversion is by means of a generic traversal class, instantiated for the variou
 
 It is the intent that the schemas, ontologies and grammars are kept in sync with those developed at the [W3C PROV WG](http://www.w3.org/2011/prov/wiki/Main_Page). However, some delay is inevitable.
 
+# Installation
+
+Sorry, no binary release yet. You need to checkout the source code and compile, by running
+{mvn clean install}.
+
+In the toolbox subproject, an executable {opmconvert} will be generated in subdirectory {toolbox/target/appassembler/bin/}.
+
+Instructions can be found in a simple [README](https://github.com/lucmoreau/ProvToolbox/blob/master/toolbox/src/main/resources/README-provconvert.txt).
+
+
+
+
+

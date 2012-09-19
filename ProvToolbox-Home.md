@@ -29,6 +29,11 @@ In the toolbox subproject, an executable `opmconvert` will be generated in subdi
 Instructions can be found in a simple [README](https://github.com/lucmoreau/ProvToolbox/blob/master/toolbox/src/main/resources/README-provconvert.txt).
 
 
+# Maven repository
 
+A maven repository is available from http://openprovenance.org/java/maven-releases/
 
+# Javadoc
+
+http://openprovenance.org/java/site/prov/apidocs/
 

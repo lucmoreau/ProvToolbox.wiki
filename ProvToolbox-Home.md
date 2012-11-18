@@ -24,9 +24,22 @@ It is the intent that the schemas, ontologies and grammars are kept in sync with
 Sorry, no binary release yet. You need to checkout the source code and compile, by running
 `mvn clean install`.  Note that the mvn build patches some generated files and assumes that unix utilities such as `sed` are in path.
 
-In the toolbox subproject, an executable `opmconvert` will be generated in subdirectory `toolbox/target/appassembler/bin/`.
 
-Instructions can be found in a simple [README](https://github.com/lucmoreau/ProvToolbox/blob/master/toolbox/src/main/resources/README-provconvert.txt).
+In the toolbox subproject, an executable `provconvert` will be generated in subdirectory `toolbox/target/appassembler/bin/`.
+
+
+````
+usage: prov-convert [-namespaces file] [-infile file] [-verbose]
+       [-version] [-debug] [-help] [-logfile file] [-outfile file]
+ -debug               print debugging information
+ -help                print this message
+ -infile <file>       use given file as input
+ -logfile <file>      use given file for log
+ -namespaces <file>   use given file as declaration of prefix namespaces
+ -outfile <file>      use given file as output
+ -verbose             be verbose
+ -version             print the version information and exit
+````
 
 
 # Maven repository
@@ -36,4 +49,3 @@ A maven repository is available from http://openprovenance.org/java/maven-releas
 # Javadoc
 
 http://openprovenance.org/java/site/prov/apidocs/
-

@@ -1,4 +1,3 @@
-
 An executable to convert between PROV representations.
 
 
@@ -28,10 +27,16 @@ An executable to convert between PROV representations.
 
 #EXAMPLE
 
+To convert a file to pdf:
 ````
-  provconvert -infile  ../prov-xml/target/pc1-full.xml -outfile target/pc1-full.pdf
+  provconvert -infile  pc1-full.xml -outfile pc1-full.pdf
 ````
 
+
+To convert a ttl file to provn:
+````
+  provconvert -infile  pc1-full.ttl -outfile pc1-full.provn
+````
 
 #NOTES
 

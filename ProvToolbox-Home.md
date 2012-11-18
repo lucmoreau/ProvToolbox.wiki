@@ -21,8 +21,14 @@ It is the intent that the schemas, ontologies and grammars are kept in sync with
 
 # Installation
 
-Sorry, no binary release yet. You need to checkout the source code and compile, by running
+To install from source, you need to checkout the source code and compile, by running
 `mvn clean install`.  Note that the mvn build patches some generated files and assumes that unix utilities such as `sed` are in path.
+
+
+# Binary Release
+Latest release 0.0.2
+
+Available from http://openprovenance.org/java/maven-releases/org/openprovenance/prov/toolbox/0.0.2/toolbox-0.0.2-release.zip
 
 
 In the toolbox subproject, an executable `provconvert` will be generated in subdirectory `toolbox/target/appassembler/bin/`.

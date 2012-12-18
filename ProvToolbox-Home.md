@@ -38,9 +38,12 @@ Thanks to Satra(see https://github.com/lucmoreau/ProvToolbox/issues/44#issuecomm
 
 
 # Binary Release
-Latest release `0.0.3`
+Latest release `0.1.0`
 
-Available from http://openprovenance.org/java/maven-releases/org/openprovenance/prov/toolbox/0.0.3/toolbox-0.0.3-release.zip
+Available from
+
+* http://openprovenance.org/java/maven-releases/org/openprovenance/prov/toolbox/0.1.0/toolbox-0.1.0-release.zip
+* http://openprovenance.org/java/maven-releases/org/openprovenance/prov/toolbox/0.0.3/toolbox-0.0.3-release.zip
 
 
 In the toolbox subproject, an executable `provconvert` will be generated in subdirectory `toolbox/target/appassembler/bin/`.
@@ -52,6 +55,15 @@ See https://github.com/lucmoreau/ProvToolbox/wiki/provconvert
 # Maven repository
 
 A maven repository is available from http://openprovenance.org/java/maven-releases/
+Configure your pom.xml with the following repository:
+
+````
+   <repository>
+	<id>mvn.prov.toolbox</id>
+	<name>maven repository for PROV toolbox</name>
+	<url>http://openprovenance.org/java/maven-releases/</url>
+</repository>
+````
 
 # Javadoc
 

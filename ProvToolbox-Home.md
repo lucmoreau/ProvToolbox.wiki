@@ -40,8 +40,7 @@ Thanks to Satra(see https://github.com/lucmoreau/ProvToolbox/issues/44#issuecomm
 # Binary Release
 Latest release `0.1.0`
 
-Available from
-
+Past binary releases:
 * http://openprovenance.org/java/maven-releases/org/openprovenance/prov/toolbox/0.1.0/toolbox-0.1.0-release.zip
 * http://openprovenance.org/java/maven-releases/org/openprovenance/prov/toolbox/0.0.3/toolbox-0.0.3-release.zip
 
@@ -58,7 +57,7 @@ A maven repository is available from http://openprovenance.org/java/maven-releas
 Configure your pom.xml with the following repository:
 
 ````
-   <repository>
+<repository>
 	<id>mvn.prov.toolbox</id>
 	<name>maven repository for PROV toolbox</name>
 	<url>http://openprovenance.org/java/maven-releases/</url>

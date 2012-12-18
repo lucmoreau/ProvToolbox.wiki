@@ -38,7 +38,7 @@ Thanks to Satra(see https://github.com/lucmoreau/ProvToolbox/issues/44#issuecomm
 
 
 # Binary Release
-Latest release `0.1.0`
+Latest release `0.1.0`. Details from [[Releases]].
 
 Past binary releases:
 * http://openprovenance.org/java/maven-releases/org/openprovenance/prov/toolbox/0.1.0/toolbox-0.1.0-release.zip

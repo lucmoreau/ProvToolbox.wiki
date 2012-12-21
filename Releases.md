@@ -1,3 +1,10 @@
+`0.1.1`
+
+* Refactor converters to/from Rdf 
+* Aligned xml schema for specialization/alternate
+* Membership support in rdf
+
+ 
 `0.1.0`
 
 * Refactored converters

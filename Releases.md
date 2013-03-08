@@ -1,3 +1,17 @@
+current work
+
+* support for latest prov-xml schema
+
+`0.1.3` 
+
+* in prov-convert, support for namespace prefix declaration
+* in prov-convert, pdf output
+* prov-dot improvements
+
+`0.1.2` (CR implementation release)
+
+* support for ProvValidator http://provenance.ecs.soton.ac.uk/
+
 `0.1.1` (Xmas release)
 
 * Refactor converters to/from Rdf 

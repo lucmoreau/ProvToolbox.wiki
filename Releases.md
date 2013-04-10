@@ -1,6 +1,13 @@
 current work
 
+* xx
+
+`0.2.0`
+
 * support for latest prov-xml schema
+* support for prov-dictionary in Java, prov-n, prov-json, and prov-xml
+* conversion of prov-dictionary from Java to rdf
+* Various bug fixes
 
 `0.1.3` 
 

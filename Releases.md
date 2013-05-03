@@ -2,6 +2,10 @@ current work
 
 * xx
 
+`0.2.1`
+
+* bug fix
+
 `0.2.0`
 
 * support for latest prov-xml schema

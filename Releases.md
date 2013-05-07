@@ -2,6 +2,10 @@ current work
 
 * xx
 
+`0.2.2`
+
+* aligned schema for prov-dictionary
+
 `0.2.1`
 
 * bug fix

@@ -12,6 +12,7 @@ An executable to convert between PROV representations.
  -logfile <file>      use given file for log
  -namespaces <file>   use given file as declaration of prefix namespaces
  -outfile <file>      use given file as output
+ -title <string>      page title (for svg)
  -verbose             be verbose
  -version             print the version information and exit
 ````

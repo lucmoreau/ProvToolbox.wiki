@@ -2,6 +2,11 @@ current work
 
 * xx
 
+`0.2.3`
+
+* display of bundles in prov-dot
+* title option in prov-dot
+
 `0.2.2`
 
 * aligned schema for prov-dictionary

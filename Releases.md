@@ -9,6 +9,8 @@ current work
 * redefined the interface to location/value/role/typ. Instead of returning arbitrary objects, they return instances of Location/Value/Role/Type, all subclasses of TypedValue
 * minimized patching of auto-generated beans by configuring bindings.xjc
 * nice accessors to statements in bundles/documents
+* better alignment with w3c schema (though no support for extensions)
+* using IDRef instead of XXRef
 
 `0.2.3`
 

@@ -7,7 +7,8 @@ current work
 * introduced package prov-model specifying the interface of beans, and core factory functionality
 * prov-xml (and future prov-sql) to implement these interfaces
 * redefined the interface to location/value/role/typ. Instead of returning arbitrary objects, they return instances of Location/Value/Role/Type, all subclasses of TypedValue
-* minmized patching of auto-generated beans by configuring bindings.xjc
+* minimized patching of auto-generated beans by configuring bindings.xjc
+* nice accessors to statements in bundles/documents
 
 `0.2.3`
 

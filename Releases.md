@@ -2,6 +2,13 @@ current work
 
 * xx
 
+`0.3.0`
+* significant refactoring in view of ORM based persistence
+* introduced package prov-model specifying the interface of beans, and core factory functionality
+* prov-xml (and future prov-sql) to implement these interfaces
+* redefined the interface to location/value/role/typ. Instead of returning arbitrary objects, they return instances of Location/Value/Role/Type, all subclasses of TypedValue
+* minmized patching of auto-generated beans by configuring bindings.xjc
+
 `0.2.3`
 
 * display of bundles in prov-dot

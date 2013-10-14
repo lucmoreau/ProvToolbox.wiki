@@ -7,6 +7,7 @@ current work
 * Currently, no support for dictionary, and extensions.
 * *KNOWN NOT TO BUILD ON MACOSX* (sed is used to patch beans, but not the arguments used here)
 * Feedback welcome on the SQL Schema and mapping.
+* Support for multi-line strings in provn
 
 `0.3.0`
 * significant refactoring in view of ORM based persistence

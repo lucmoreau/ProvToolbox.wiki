@@ -8,6 +8,11 @@ current work
 * *KNOWN NOT TO BUILD ON MACOSX* (sed is used to patch beans, but not the arguments used here)
 * Feedback welcome on the SQL Schema and mapping.
 * Support for multi-line strings in provn
+* extensive testing of attributes
+* support for rdf 1.1 data types
+* moved away from jaxb serialization since it didn't handle qnames properly
+* beans no longer generated automatically 
+* removed getAny() replaced by getOthers()
 
 `0.3.0`
 * significant refactoring in view of ORM based persistence

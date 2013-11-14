@@ -6,9 +6,9 @@ current work
 * Support for multi-line strings in provn
 * extensive testing of attributes
 * support for rdf 1.1 data types
-* moved away from jaxb serialization since it didn't handle qnames properly
+* moved away from default jaxb serialization of attributes since it didn't handle qnames properly. Custom serializer used instead.
 * beans no longer generated automatically 
-* removed getAny() replaced by getOthers()
+* removed getAny() replaced by getOther()
 * Introduced Namespace class for management of namespaces
 * Defined function to collect all namespaces (and associated prefixes) in a document
 * Introduced explicit classes for all attributes Location, Role, Value, Type, Other

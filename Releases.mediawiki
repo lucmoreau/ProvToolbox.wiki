@@ -1,18 +1,24 @@
 current work
+`0.4.1-SNAPSHOT`
 
 * xx
 
-`0.3.1-SNAPSHOT`
+`0.4.0`
+* Extensive refactorization of Beans
+** moved away from default jaxb serialization of attributes since it didn't handle qnames properly. Custom serializer used instead.
+** Introduced explicit classes for all attributes Location, Role, Value, Type, Other
+** Changed the beans to handle serializations of attributes: it now relies on a sorted list of all attributes.
+** extensive testing of attributes
+** support for rdf 1.1 data types
+** beans no longer generated automatically 
+** removed getAny() replaced by getOther()
+
+* Bug fixes
 * Support for multi-line strings in provn
-* extensive testing of attributes
-* support for rdf 1.1 data types
-* moved away from default jaxb serialization of attributes since it didn't handle qnames properly. Custom serializer used instead.
-* beans no longer generated automatically 
-* removed getAny() replaced by getOther()
+
 * Introduced Namespace class for management of namespaces
 * Defined function to collect all namespaces (and associated prefixes) in a document
-* Introduced explicit classes for all attributes Location, Role, Value, Type, Other
-* Changed the beans to handle serializations of attributes: it now relies on a sorted list of all attributes.
+
 * Introduced a class DOMProcessing grouping all dom-related processing
 * Defined method getKind on all beans
 * Defined enumerated type for all types of statements

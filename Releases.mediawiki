@@ -16,6 +16,9 @@ current work
 
 * Bug fixes
 ** Support for multi-line strings in provn
+** issue #82
+** issue #83
+** issue #81
 
 * Namespace management
 ** Introduced Namespace class for management of namespaces

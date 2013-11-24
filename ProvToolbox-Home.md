@@ -1,6 +1,6 @@
-# The PROV Toolbox
+# ProvToolbox
 
-The ProvToolbox is a Java toolbox to create and convert W3C Provenance PROV representations between Java, RDF, PROV-XML,  PROV-N, PROV-JSON, and dot.
+ProvToolbox is a Java toolbox to create and convert W3C Provenance PROV representations between Java, RDF, PROV-XML,  PROV-N, PROV-JSON, and dot.
 
 
 # Philosophy

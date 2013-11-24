@@ -34,7 +34,7 @@ current work
 
 
 
-`0.3.0`
+==0.3.0==
 * significant refactoring in view of ORM based persistence
 * introduced package prov-model specifying the interface of beans, and core factory functionality
 * prov-xml (and future prov-sql) to implement these interfaces

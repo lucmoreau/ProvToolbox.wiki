@@ -5,7 +5,7 @@ The ProvToolbox is a Java toolbox to create and convert W3C Provenance PROV repr
 
 # Philosophy
 
-See blog: http://openprovenance.org/java/site/prov/apidocs/
+See blog: http://lucmoreau.wordpress.com/2013/11/24/what-is-in-provtoolbox-0-4-0/ 
 
 # Toolkits
 * For the XML representation, ProvToolbox relies on JAXB converting beans to xml and vice-versa.

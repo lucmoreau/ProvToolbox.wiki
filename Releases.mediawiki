@@ -3,7 +3,7 @@ current work
 
 * xx
 
-`0.4.0`
+=0.4.0=
 * Extensive refactorization of Beans
 ** moved away from default jaxb serialization of attributes since it didn't handle qnames properly. Custom serializer used instead.
 ** Introduced explicit classes for all attributes Location, Role, Value, Type, Other

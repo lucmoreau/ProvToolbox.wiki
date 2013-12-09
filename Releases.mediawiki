@@ -1,6 +1,8 @@
 ==0.4.1-SNAPSHOT==
 
-* xx
+* Continued refactorization of Beans
+** Introduced class QualifiedName
+** All beans in prov-model now refer to QualifiedName (no reference to IDRef anymore)
 
 ==0.4.0==
 * Extensive refactorization of Beans

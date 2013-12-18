@@ -6,6 +6,8 @@
 * New "visitor" interface StatementAction (and StatementActionValue) replacing RecordAction( and Record Value)
 * Systematic Testing of Keys in dictionary insertions
 * Chaining of Namespace objects to support nesting of bundle inside document
+* Reimplemented utility getter/setter without reflection. Moved them to prov-model
+* Replaced old 'visitor' interface (RecordAction) by new one (StatementAction)
 
 ==0.4.0==
 * Extensive refactorization of Beans

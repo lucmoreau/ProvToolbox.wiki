@@ -3,6 +3,9 @@
 * Continued refactorization of Beans
 ** Introduced class QualifiedName
 ** All beans in prov-model now refer to QualifiedName (no reference to IDRef anymore)
+* New "visitor" interface StatementAction (and StatementActionValue) replacing RecordAction( and Record Value)
+* Systematic Testing of Keys in dictionary insertions
+* Chaining of Namespace objects to support nesting of bundle inside document
 
 ==0.4.0==
 * Extensive refactorization of Beans

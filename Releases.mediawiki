@@ -12,6 +12,7 @@
 * Reimplemented utility getter/setter without reflection. Moved them to prov-model
 * Replaced old 'visitor' interface (RecordAction) by new one (StatementAction)
 * prov-n/prov-json/prov-rdf/prov-dot depend only of prov-model
+* Documentation: see http://openprovenance.org/java/site/0_5_0/apidocs/
 
 ==0.4.0==
 * Extensive refactorization of Beans

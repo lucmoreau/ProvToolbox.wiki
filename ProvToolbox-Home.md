@@ -39,10 +39,10 @@ Thanks to Satra (see https://github.com/lucmoreau/ProvToolbox/issues/44#issuecom
 
 
 # Binary Release
-Latest release `0.4.0`. Details from [[Releases]].
+Latest release `0.5.0`. Details from [[Releases]].
 
 Past binary releases:
-* http://openprovenance.org/java/maven-releases/org/openprovenance/prov/toolbox/0.4.0/toolbox-0.4.0-release.zip
+* http://openprovenance.org/java/maven-releases/org/openprovenance/prov/toolbox/0.5.0/toolbox-0.5.0-release.zip
 
 In the toolbox subproject, an executable `provconvert` will be generated in subdirectory `toolbox/target/appassembler/bin/`.
 

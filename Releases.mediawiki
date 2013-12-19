@@ -1,4 +1,7 @@
-==0.4.1-SNAPSHOT==
+==0.5.1-SNAPSHOT==
+* ...
+
+==0.5.0==
 
 * Continued refactorization of Beans
 ** Introduced class QualifiedName

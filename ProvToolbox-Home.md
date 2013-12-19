@@ -14,14 +14,16 @@ See blog: http://lucmoreau.wordpress.com/2013/11/24/what-is-in-provtoolbox-0-4-0
 * For the JSON conversion, ProvToolbox relies on GSON to convert to prov-json, further a [JSON Schema](https://github.com/lucmoreau/ProvToolbox/blob/master/json/schema/prov-json-schema.js) has been developed.
 
 
+# Requirements
+To build ProvToolbox, you need the following to be available in your executable PATH:
+* `xmllint`: the xmllint, xml schema validator, needs to be in the path for prov-xml to compile
+* `dot`: the dot executable (graphiz) needs to be in the path for prov-dot to compile
+
+
 # Installation
 
 To install from source, you need to checkout the source code and compile, by running
 `mvn clean install`. 
-
-Note that:
-* xmllint xml schema validator needs to be in the path for prov-xml to compile
-* the dot executable (graphiz) needs to be in the path for prov-dot to compile
 
 ## Installation on MacOSX
 

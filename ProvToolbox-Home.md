@@ -11,7 +11,7 @@ See blog: http://lucmoreau.wordpress.com/2013/11/24/what-is-in-provtoolbox-0-4-0
 * For the XML representation, ProvToolbox relies on JAXB converting beans to xml and vice-versa.
 * For the RDF representation, ProvToolbox relies on Sesame
 * For the PROV-N representation, ProvToolbox relies on ANTLR, a parser generator converting a [Grammar for PROV-N] (https://github.com/lucmoreau/ProvToolbox/blob/master/prov-n/src/main/antlr3/org/openprovenance/prov/noation/PROV_N.g)into a Java parser.
-* For the JSON conversion, ProvToolbox relies on GSON to convert to prov-json, further a [JSON Schema](https://github.com/lucmoreau/ProvToolbox/blob/master/json/schema/prov-json-schema.js) has been developed.
+* For the JSON conversion, ProvToolbox relies on GSON to convert to prov-json, further a [JSON Schema](https://github.com/lucmoreau/ProvToolbox/blob/master/prov-json/schema/prov-json-schema-v4.js) has been developed.
 
 
 # Requirements

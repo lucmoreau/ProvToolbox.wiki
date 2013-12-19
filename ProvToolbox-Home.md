@@ -63,4 +63,4 @@ Configure your pom.xml with the following repository:
 
 # Javadoc
 
-http://openprovenance.org/java/site/prov/apidocs/
+http://openprovenance.org/java/site/0_5_0/apidocs/

@@ -1,5 +1,7 @@
 ==0.5.1-SNAPSHOT==
-* ...
+* Embedded jvnet.Equals/ToString interfaces and implementation in prov-xml to avoid nasty artifact class.
+* Fixed a bug with xsd namespace when parsing rdf.
+* Fixed issue #61.
 
 ==0.5.0==
 

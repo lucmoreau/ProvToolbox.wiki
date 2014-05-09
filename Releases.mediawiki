@@ -3,6 +3,8 @@
 * Fixed a bug with xsd namespace when parsing rdf.
 * Fixed issue #61.
 * Made sure exceptions in Interop Framework were properly chained.
+* Integrated Jamal random generator code. Can be called from command line with -generator option
+* First version of prov-template
 
 ==0.5.0==
 

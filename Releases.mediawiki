@@ -1,10 +1,21 @@
-==0.5.1-SNAPSHOT==
+==0.6.1-SNAPSHOT==
+
+*
+
+==0.6.0==
+
+* First tutorial
+* Fixed collection of issues #61, #86, #88, #89, #90, #91, #94, #95, 96, #99, #101.
+* Cleaned up dependency management
 * Embedded jvnet.Equals/ToString interfaces and implementation in prov-xml to avoid nasty artifact class.
 * Fixed a bug with xsd namespace when parsing rdf.
-* Fixed issue #61.
 * Made sure exceptions in Interop Framework were properly chained.
-* Integrated Jamal random generator code. Can be called from command line with -generator option
+* Integrated Jamal's random generator code. Can be called from command line with -generator option
 * First version of prov-template
+* Support for interoperability across representation: cfr writeDocument, readDocument, and content negotiation support in prov-convert
+* Extensive work on prov-sql, in particular roundtrip testing
+* Testing through validator and translator at https://provenance.ecs.soton.ac.uk/validator/
+ 
 
 ==0.5.0==
 

@@ -1,13 +1,3 @@
-# ProvToolbox
-
-ProvToolbox is a Java toolbox to create and convert W3C Provenance PROV representations between Java, RDF, PROV-XML,  PROV-N, PROV-JSON, and dot.
-
-
-# Philosophy
-
-See blog: http://lucmoreau.wordpress.com/2013/11/24/what-is-in-provtoolbox-0-4-0/ 
-
-
 
 # Requirements
 To build ProvToolbox, you need the following to be available in your executable PATH:
@@ -15,7 +5,7 @@ To build ProvToolbox, you need the following to be available in your executable 
 * `dot`: the dot executable (graphiz) needs to be in the path for prov-dot to compile
 
 
-# Installation
+# Building from source
 
 To install from source, you need to checkout the source code and compile, by running
 `mvn clean install`. 

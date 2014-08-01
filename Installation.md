@@ -1,4 +1,3 @@
-
 # Requirements
 To build ProvToolbox, you need the following to be available in your executable PATH:
 * `xmllint`: the xmllint, xml schema validator, needs to be in the path for prov-xml to compile
@@ -10,7 +9,7 @@ To build ProvToolbox, you need the following to be available in your executable 
 To install from source, you need to checkout the source code and compile, by running
 `mvn clean install`. 
 
-## Installation on MacOSX
+## Building on MacOSX
 
 Installation on MacOSX requires the following configuration:
 

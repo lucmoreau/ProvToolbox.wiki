@@ -1,6 +1,9 @@
 ==0.6.1-SNAPSHOT==
 
-*
+* support for maven central (Sonatype OSS)
+* updated tutorial (removed repository declaration)
+* removed dependency on jaxb2_common
+* renamed NamedBundle to Bundle (fairly unused Bundle was renamed to BundleEntity) 
 
 ==0.6.0==
 

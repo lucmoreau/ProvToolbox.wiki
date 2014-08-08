@@ -36,18 +36,7 @@ Man pages: https://github.com/lucmoreau/ProvToolbox/wiki/provconvert
 
 # Maven repository
 
-A maven repository is available from http://openprovenance.org/java/maven-releases/
-Configure your pom.xml with the following repository:
-
-````
-<repository>
-	<id>mvn.prov.toolbox</id>
-	<name>maven repository for PROV toolbox</name>
-	<url>http://openprovenance.org/java/maven-releases/</url>
-</repository>
-````
-
-Further explanation can be found in the tutorials: https://github.com/lucmoreau/ProvToolbox/#tutorials
+ProvToolbox is now deployed on Maven central. There is no need to configure repositories.
 
 # Javadoc
 

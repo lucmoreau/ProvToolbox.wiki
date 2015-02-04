@@ -5,7 +5,8 @@
 * Misc Bug fixing in ProvToDot 
 * fixed bug in json parser for bundle id and namespaces
 * rpm generation for toolbox
-* prov-template test for tmpl:time, etc
+* prov-template: test for tmpl:time, etc
+* prov-template: by default, prov-template no longer adds tmpl:order attributes in expanded document. Introduced -genorder option in provconvert
 
 ==0.6.1==
 

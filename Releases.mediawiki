@@ -1,12 +1,13 @@
 ==0.6.2-SNAPSHOT==
 
-* Introduced IndexedDocument (in prov-model) as a mechanism to index the content of a document
-* provconvert supports indexing and flattening of Document
-* Misc Bug fixing in ProvToDot 
-* fixed bug in json parser for bundle id and namespaces
-* rpm generation for toolbox
+* prov-model: introduced IndexedDocument as a mechanism to index the content of a document (testing in prov-xml)
+* toolbox: provconvert supports indexing and flattening of Document (options: -index -flatten)
+* prov-dot: misc bug fixing in ProvToDot and minor improvements 
+* prov-json: fixed bug in json parser for bundle id and namespaces
+* toolbox: now rpm generation
 * prov-template: test for tmpl:time, etc
 * prov-template: by default, prov-template no longer adds tmpl:order attributes in expanded document. Introduced -genorder option in provconvert
+* refreshed some maven dependencies
 
 ==0.6.1==
 

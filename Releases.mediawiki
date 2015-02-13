@@ -2,11 +2,13 @@
 
 * prov-model: introduced IndexedDocument as a mechanism to index the content of a document (testing in prov-xml)
 * toolbox: provconvert supports indexing and flattening of Document (options: -index -flatten)
+* toolbox: now rpm generation
+* toolbox: now support conversion to png,jpeg,pdf
 * prov-dot: misc bug fixing in ProvToDot and minor improvements 
 * prov-json: fixed bug in json parser for bundle id and namespaces
-* toolbox: now rpm generation
 * prov-template: test for tmpl:time, etc
 * prov-template: by default, prov-template no longer adds tmpl:order attributes in expanded document. Introduced -genorder option in provconvert
+* prov-xml: introduced non-standard convention to serialize local names starting with digit tmpl:2dvalue -> tmpl:_2dvalue
 * refreshed some maven dependencies
 
 ==0.6.1==

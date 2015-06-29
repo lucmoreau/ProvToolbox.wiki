@@ -1,5 +1,6 @@
 ==0.6.2-SNAPSHOT==
 
+* toolbox: now support merging (and optional flattening) of multiple documents, with options -merge (and -flatten)
 * prov-template: properly computes transitive closure for link relation
 * toolbox: option to specify format of input/output files without relying on extension
 * prov-model: introduced IndexedDocument as a mechanism to index the content of a document (testing in prov-xml)

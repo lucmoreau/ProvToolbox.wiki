@@ -1,16 +1,16 @@
 ==0.6.2-SNAPSHOT==
 
-* prov-n: issue #112: adding newline at the end of provn file.
-* toolbox: -version option now showing version!
-* toolbox: now support merging (and optional flattening) of multiple documents, with options -merge (and -flatten)
-* prov-template: properly computes transitive closure for link relation
-* toolbox: option to specify format of input/output files without relying on extension
-* prov-model: introduced IndexedDocument as a mechanism to index the content of a document (testing in prov-xml)
+* toolbox: provconvert -version option now showing version!
+* toolbox: provconvert now supports merging (and optional flattening) of multiple documents, with options -merge (and -flatten)
+* toolbox: provconvert option to specify format of input/output files without relying on extension
 * toolbox: provconvert supports indexing and flattening of Document (options: -index -flatten)
 * toolbox: now rpm generation
-* toolbox: now support conversion to png,jpeg,pdf
+* toolbox: provconvert now supports conversion to png,jpeg,pdf
+* prov-model: introduced IndexedDocument as a mechanism to index the content of a document (testing in prov-xml)
+* prov-n: issue #112: adding newline at the end of provn file.
 * prov-dot: misc bug fixing in ProvToDot and minor improvements 
 * prov-json: fixed bug in json parser for bundle id and namespaces
+* prov-template: properly computes transitive closure for link relation
 * prov-template: test for tmpl:time, etc
 * prov-template: by default, prov-template no longer adds tmpl:order attributes in expanded document. Introduced -genorder option in provconvert
 * prov-xml: introduced non-standard convention to serialize local names starting with digit tmpl:2dvalue -> tmpl:_2dvalue

@@ -1,5 +1,6 @@
 ==0.6.2-SNAPSHOT==
 
+* prov-n: issue #112: adding newline at the end of provn file.
 * toolbox: -version option now showing version!
 * toolbox: now support merging (and optional flattening) of multiple documents, with options -merge (and -flatten)
 * prov-template: properly computes transitive closure for link relation

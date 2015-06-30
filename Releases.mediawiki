@@ -2,10 +2,12 @@
 
 * toolbox: provconvert -version option now showing version!
 * toolbox: provconvert now supports merging (and optional flattening) of multiple documents, with options -merge (and -flatten)
+* toolbox: provconvert use - as a filename to use unix-style stdio (use in conjunction with specifying format)
 * toolbox: provconvert option to specify format of input/output files without relying on extension
 * toolbox: provconvert supports indexing and flattening of Document (options: -index -flatten)
 * toolbox: now rpm generation
 * toolbox: provconvert now supports conversion to png,jpeg,pdf
+* toolbox: provconvert -formats reports supported formats
 * prov-model: introduced IndexedDocument as a mechanism to index the content of a document (testing in prov-xml)
 * prov-n: issue #112: adding newline at the end of provn file.
 * prov-dot: misc bug fixing in ProvToDot and minor improvements 

@@ -1,5 +1,7 @@
-==0.6.2-SNAPSHOT==
+==0.6.3-SNAPSHOT==
 
+==0.6.2==
+* tutorial2 and tutorial3
 * toolbox: provconvert -version option now showing version!
 * toolbox: provconvert now supports merging (and optional flattening) of multiple documents, with options -merge (and -flatten)
 * toolbox: provconvert use - as a filename to use unix-style stdio (use in conjunction with specifying format)

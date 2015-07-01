@@ -23,9 +23,15 @@ Thanks to Satra (see https://github.com/lucmoreau/ProvToolbox/issues/44#issuecom
 
 
 # Installing Binary Release
-Latest release `0.6.1`. Details from [[Releases]].
+Latest release `0.6.2`. Details from [[Releases]].
 
-There is no installation procedure per se, but there is a zip archive, containing a binary executable  `provconvert` in the bin/ subdirectory. The latest binary release can be found at:
+We now offer an RPM (Red-Hat Package Manager) for binary release. Using the rpm command, one can now install provconvert with:
+
+      rpm -U https://repo1.maven.org/maven2/org/openprovenance/prov/toolbox/0.6.2/toolbox-0.6.2-rpm.rpm
+
+
+Otherwise, there is no installer per se, but there is a zip archive, containing a binary executable  `provconvert` in the bin/ subdirectory. The latest binary release can be found at:
+* http://search.maven.org/remotecontent?filepath=org/openprovenance/prov/toolbox/0.6.2/toolbox-0.6.2-release.zip
 * http://search.maven.org/remotecontent?filepath=org/openprovenance/prov/toolbox/0.6.1/toolbox-0.6.1-release.zip
 * http://openprovenance.org/java/maven-releases/org/openprovenance/prov/toolbox/0.6.0/toolbox-0.6.0-release.zip
 
@@ -40,7 +46,7 @@ ProvToolbox is now deployed on Maven central. There is no need to configure repo
 
 # Javadoc
 
-http://openprovenance.org/java/site/0_6_0/apidocs/
+http://openprovenance.org/java/site/0_6_2/apidocs/
 
 
 # Key Dependencies

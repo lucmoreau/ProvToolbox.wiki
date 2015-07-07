@@ -2,3 +2,10 @@ The topic of "qualified names" is complex, since it involves the notion of [QNam
 
 ProvToolbox uses the class [org.openprovenance.prov.model.QualifiedName](http://openprovenance.org/java/site/latest/apidocs/org/openprovenance/prov/model/QualifiedName.html) to represent qualified names.
 
+## Default XSD namespace
+
+## Encoding of type as a prov:QUALIFIED_NAME
+
+## Handling of xsd:QName
+
+

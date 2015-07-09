@@ -16,7 +16,7 @@ The [W3C XML Schema Definition Language (XSD) 1.1 Part 2: Datatypes](http://www.
     "ex:value" %% prov:QUALIFIED_NAME
     'ex:value'
 
-
+Before version 0.7.0, ProvToolbox was not supporting the notation with prov:QUALIFIED_NAME. It supports it with 0.7.0.
 
 
 ## Handling of xsd:QName

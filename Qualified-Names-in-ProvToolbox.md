@@ -9,9 +9,15 @@ ProvToolbox uses the class [org.openprovenance.prov.model.QualifiedName](http://
 The [W3C XML Schema Definition Language (XSD) 1.1 Part 2: Datatypes](http://www.w3.org/TR/2012/REC-xmlschema11-2-20120405/#namespaces) uses the namespace URI http://www.w3.org/2001/XMLSchema for its built-in datatypes. Note the lack of hash (#) at the end of the URI: it is not a typo. So good for interoperability! Since 0.7.0, this namespace URI is only used when marshalling or unmarshalling XML documents. (It used to be the XML namespace URI that ProvToobox used by default before 0.7.0, but we have moved away from this)
 
 
-
-
-
 ## Encoding of type as a prov:QUALIFIED_NAME
+
+[PROV-N](http://www.w3.org/TR/prov-n/#expression-literal) states that The two following expressions are qualified names. Values of type qualified name can be conveniently expressed within single quotes.
+
+
+  "ex:value" %% prov:QUALIFIED_NAME
+  'ex:value'
+
+
+
 
 ## Handling of xsd:QName

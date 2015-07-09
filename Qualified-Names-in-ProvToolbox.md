@@ -19,13 +19,13 @@ The [W3C XML Schema Definition Language (XSD) 1.1 Part 2: Datatypes](http://www.
 Before version 0.7.0, ProvToolbox was not supporting the notation with prov:QUALIFIED_NAME. It supports it with 0.7.0.
 
 
-## Handling of xsd:QName
+## Handling of `xsd:QName`
 
 
 [PROV-DM](http://www.w3.org/TR/prov-dm/#term-value) states 
 ``If RDF 1.1 Concepts and Abstract Syntax becomes a W3C Recommendation, all references in PROV to RDF Concepts and Abstract Syntax will be normative references to the 1.1 Recommendation.
 
-RDF concepts itself states that's xsd:QName is amongst the xsd datatypes that should not be used because it require an enclosing XML document context.  Therefore, XsdQName should not be used in PROV.
+RDF concepts itself states that `xsd:QName` is amongst the xsd datatypes that should not be used because it require an enclosing XML document context.  Therefore, `xsd:QName` should not be used in PROV.
 
-
+For this reason, ProvToolbox introduces `org.openprovenance.prov.model.QualifiedName` and prefers using it over `javax.xml.namespace.QName` (even though they have similar constructors and accessors).
 

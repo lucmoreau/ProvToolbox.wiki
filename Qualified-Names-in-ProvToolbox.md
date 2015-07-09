@@ -20,3 +20,12 @@ Before version 0.7.0, ProvToolbox was not supporting the notation with prov:QUAL
 
 
 ## Handling of xsd:QName
+
+
+[PROV-DM](http://www.w3.org/TR/prov-dm/#term-value) states 
+``If RDF 1.1 Concepts and Abstract Syntax becomes a W3C Recommendation, all references in PROV to RDF Concepts and Abstract Syntax will be normative references to the 1.1 Recommendation.
+
+RDF concepts itself states that's xsd:QName is amongst the xsd datatypes that should not be used because it require an enclosing XML document context.  Therefore, XsdQName should not be used in PROV.
+
+
+

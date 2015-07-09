@@ -4,8 +4,12 @@ ProvToolbox uses the class [org.openprovenance.prov.model.QualifiedName](http://
 
 ## Default XSD namespace
 
+[PROV-DM](http://www.w3.org/TR/prov-dm/#namespaces), [PROV-N](http://www.w3.org/TR/prov-n/#notational-conventions), [PROV-O](http://www.w3.org/TR/prov-o/#namespaces) all use http://www.w3.org/2000/10/XMLSchema# as the XML Schema Namespace URI.  Since 0.7.0, it is also the default in ProvToolbox.
+
+
+
+
 ## Encoding of type as a prov:QUALIFIED_NAME
 
 ## Handling of xsd:QName
-
 

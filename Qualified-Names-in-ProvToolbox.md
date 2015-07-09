@@ -13,9 +13,8 @@ The [W3C XML Schema Definition Language (XSD) 1.1 Part 2: Datatypes](http://www.
 
 [PROV-N](http://www.w3.org/TR/prov-n/#expression-literal) states that The two following expressions are qualified names. Values of type qualified name can be conveniently expressed within single quotes.
 
-
-   "ex:value" %% prov:QUALIFIED_NAME
-   'ex:value'
+    "ex:value" %% prov:QUALIFIED_NAME
+    'ex:value'
 
 
 

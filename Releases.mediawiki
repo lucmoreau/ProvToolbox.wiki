@@ -1,4 +1,11 @@
 ==0.6.3-SNAPSHOT==
+* prov-dot: support for visualization some prov attributes
+* provconvert -compare option
+* bug fixes
+** prov:InternationalizedString #133
+** prefix #132
+** escaping #120
+** visualisation of prov:value  #71
 
 ==0.6.2==
 * tutorial2 and tutorial3

@@ -2,10 +2,11 @@
 * comparator function exposed in provconvert
 * better support for syntax checking of qualified names and QNames
 * made the xsd schema URI as known by RDF (with a hash) the default namespace
-* tests for unicode
-* prov-dot: support for visualization some prov attributes
-* provconvert -compare option
-* tutorial
+* tests for unicode and internationalization
+* prov-dot: support for visualization of some prov attributes
+* provconvert -compare and -outcompare options
+* fixed issues with prov:QUALIFIED_NAME, and remove QNames except for xml import/export
+* tutorial 4
 * bug fixes
 ** prov:InternationalizedString #133
 ** incorrect prefix declaration in export #132

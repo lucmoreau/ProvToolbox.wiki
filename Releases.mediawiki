@@ -8,8 +8,8 @@
 * fixed issues with prov:QUALIFIED_NAME, and remove QNames except for xml import/export
 * tutorial 4
 * bug fixes
-** prov:InternationalizedString #133
-** incorrect prefix declaration in export #132
+** prov:InternationalizedString https://github.com/lucmoreau/ProvToolbox/issues/133
+** incorrect prefix declaration in export https://github.com/lucmoreau/ProvToolbox/issues/132
 ** parsing relative uris with input stream in ttl #122
 ** prov-n qualified names written as "ex:foo" %% prov:QUALIFIED_NAME #109
 ** warning for prov:label non-string value #104

@@ -14,8 +14,8 @@
 ** prov-n qualified names written as "ex:foo" %% prov:QUALIFIED_NAME https://github.com/lucmoreau/ProvToolbox/issues/109
 ** warning for prov:label non-string value https://github.com/lucmoreau/ProvToolbox/issues/104
 ** escaping of characters in Qualifed Names and QNames https://github.com/lucmoreau/ProvToolbox/issues/120
-** visualisation of prov:value  #71
-** conversion to dot #67
+** visualisation of prov:value  https://github.com/lucmoreau/ProvToolbox/issues/71
+** conversion to dot https://github.com/lucmoreau/ProvToolbox/issues/67
 
 ==0.6.2==
 * tutorial2 and tutorial3

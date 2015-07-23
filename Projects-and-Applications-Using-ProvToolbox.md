@@ -3,3 +3,5 @@ _Is your application using ProvToolbox? Please send me the relevant details, and
 * ProvStore (https://provenance.ecs.soton.ac.uk/store/) —— project [Orchid](http://www.orchid.ac.uk/) —— relies on ProvToolbox for conversions from RDF and PROV-N.
 
 * SmartShare (http://www.smart-society-project.eu/software/smartshare/) —— project [SmartSociety](http://www.smart-society-project.eu/) —— relies on ProvToolbox for its template processing (see [prov-template](https://provenance.ecs.soton.ac.uk/prov-template/).
+
+* ProvValidator (https://provenance.ecs.soton.ac.uk/validator/view/validator.html) ——  relies on ProvToolbox for   reading PROV documents in any serialization, building their Java representation, and implementing [PROV-CONSTRAINTS](http://www.w3.org/TR/prov-constraints/).

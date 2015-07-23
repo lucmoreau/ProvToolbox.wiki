@@ -10,10 +10,10 @@
 * bug fixes
 ** prov:InternationalizedString https://github.com/lucmoreau/ProvToolbox/issues/133
 ** incorrect prefix declaration in export https://github.com/lucmoreau/ProvToolbox/issues/132
-** parsing relative uris with input stream in ttl #122
-** prov-n qualified names written as "ex:foo" %% prov:QUALIFIED_NAME #109
-** warning for prov:label non-string value #104
-** escaping of characters in Qualifed Names and QNames #120
+** parsing relative uris with input stream in ttl https://github.com/lucmoreau/ProvToolbox/issues/122
+** prov-n qualified names written as "ex:foo" %% prov:QUALIFIED_NAME https://github.com/lucmoreau/ProvToolbox/issues/109
+** warning for prov:label non-string value https://github.com/lucmoreau/ProvToolbox/issues/104
+** escaping of characters in Qualifed Names and QNames https://github.com/lucmoreau/ProvToolbox/issues/120
 ** visualisation of prov:value  #71
 ** conversion to dot #67
 

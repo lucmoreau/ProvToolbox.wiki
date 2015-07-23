@@ -8,9 +8,13 @@
 * tutorial
 * bug fixes
 ** prov:InternationalizedString #133
-** prefix #132
-** escaping #120
+** incorrect prefix declaration in export #132
+** parsing relative uris with input stream in ttl #122
+** prov-n qualified names written as "ex:foo" %% prov:QUALIFIED_NAME #109
+** warning for prov:label non-string value #104
+** escaping of characters in Qualifed Names and QNames #120
 ** visualisation of prov:value  #71
+** conversion to dot #67
 
 ==0.6.2==
 * tutorial2 and tutorial3

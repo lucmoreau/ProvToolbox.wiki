@@ -48,9 +48,9 @@ The purpose of this document is to outline the mapping process of Qualified Name
 <tr><td>ex:a01b]c</td><td>ex:a01b_5Dc</td><td>] mapped to _5D</td></tr>
 <tr><td>ex:a01b.c</td><td>ex:a01b.c</td><td>. permitted in QName</td></tr>
 <tr><td>ex:a01bc.</td><td>ex:a01bc.</td><td>. permitted at end of QName</td></tr>
-<tr><td>ex:='(),_:;[].@~</td><td>ex:__3D_27_28_29_2C___3A_3B_5B_5D._40_7E</td><td></td></tr>
+<tr><td>ex:='(),_:;[].@~</td><td>ex:__3D_27_28_29_2C___3A _3B_5B_5D._40_7E</td><td></td></tr>
 <tr><td>ex:?a\=b</td><td>ex:__3Fa_5C_3Db</td><td></td></tr>
-<tr><td>ex:55348dff-4fcc-4ac2-ab56-641798c64400</td><td>ex:_55348dff-4fcc-4ac2- ab56-641798c64400</td><td></td></tr>
+<tr><td>ex:55348dff-4fcc-4ac2-ab56-641798c64400</td><td>ex:_55348dff-4fcc-4ac2-ab56-641798c64400</td><td></td></tr>
 <tr><td>ex:À-ÖØ-öø-˿Ͱͽ</td><td>ex:À-ÖØ-öø-˿Ͱͽ</td><td></td></tr>
 </table>
 

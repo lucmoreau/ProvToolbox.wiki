@@ -31,27 +31,27 @@ The purpose of this document is to outline the mapping process of Qualified Name
 <tr><td>ex:01</td><td>ex:_01</td><td>QName starting by a non PN_CHAR_START to be escaped with _</td></tr>
 <tr><td>ex:</td><td>ex:_</td><td>empty local name mapped to _</td></tr>
 <tr><td>ex:_</td><td>ex:___</td><td>_ escaped, and escaped again since at the start</td></tr>
-<tr><td>ex:a@b</td><td>ex:a_40b</td><td></td></tr>
-<tr><td>ex:a~b</td><td>ex:a_7Eb</td><td></td></tr>
-<tr><td>ex:a&b</td><td>ex:a_26b</td><td></td></tr>
-<tr><td>ex:a+b</td><td>ex:a_2Bb</td><td></td></tr>
-<tr><td>ex:a*b</td><td>ex:a_2Ab</td><td></td></tr>
-<tr><td>ex:a#b</td><td>ex:a_23b</td><td></td></tr>
-<tr><td>ex:a$b</td><td>ex:a_24b</td><td></td></tr>
-<tr><td>ex:a!b</td><td>ex:a_21b</td><td></td></tr>
-<tr><td>ex:a01bc</td><td>ex:a01bc</td><td></td></tr>
-<tr><td>ex:a01/bc</td><td>ex:a01_2Fbc</td><td></td></tr>
-<tr><td>ex:a01b\c</td><td>ex:a01b_5Cc</td><td></td></tr>
-<tr><td>ex:a01b=c</td><td>ex:a01b_3Dc</td><td></td></tr>
-<tr><td>ex:a01b'c</td><td>ex:a01b_27c</td><td></td></tr>
-<tr><td>ex:a01b(c</td><td>ex:a01b_28c</td><td></td></tr>
-<tr><td>ex:a01b)c</td><td>ex:a01b_29c</td><td></td></tr>
-<tr><td>ex:a01b,c</td><td>ex:a01b_2Cc</td><td></td></tr>
+<tr><td>ex:a@b</td><td>ex:a_40b</td><td>Mapping of @ to _40</td></tr>
+<tr><td>ex:a~b</td><td>ex:a_7Eb</td><td>Mapping of  ~ to _7E</td></tr>
+<tr><td>ex:a&b</td><td>ex:a_26b</td><td>Mapping of  & to _26</td></tr>
+<tr><td>ex:a+b</td><td>ex:a_2Bb</td><td>Mapping of + to _2B</td></tr>
+<tr><td>ex:a*b</td><td>ex:a_2Ab</td><td>Mapping of * to _2A</td></tr>
+<tr><td>ex:a#b</td><td>ex:a_23b</td><td>Mapping of # to _23</td></tr>
+<tr><td>ex:a$b</td><td>ex:a_24b</td><td>Mapping of $ to _24</td></tr>
+<tr><td>ex:a!b</td><td>ex:a_21b</td><td>Mapping of ! to _21b</td></tr>
+<tr><td>ex:a01bc</td><td>ex:a01bc</td><td>Mapping of to </td></tr>
+<tr><td>ex:a01/bc</td><td>ex:a01_2Fbc</td><td>Mapping of to </td></tr>
+<tr><td>ex:a01b\c</td><td>ex:a01b_5Cc</td><td>Mapping of to </td></tr>
+<tr><td>ex:a01b=c</td><td>ex:a01b_3Dc</td><td>Mapping of to </td></tr>
+<tr><td>ex:a01b'c</td><td>ex:a01b_27c</td><td>Mapping of to </td></tr>
+<tr><td>ex:a01b(c</td><td>ex:a01b_28c</td><td>Mapping of to </td></tr>
+<tr><td>ex:a01b)c</td><td>ex:a01b_29c</td><td>Mapping of to </td></tr>
+<tr><td>ex:a01b,c</td><td>ex:a01b_2Cc</td><td>Mapping of to </td></tr>
 <tr><td>ex:a01b_c</td><td>ex:a01b__c</td><td>Escape _</td></tr>
 <tr><td>ex:a01b:c</td><td>ex:a01b_3Ac</td><td></td></tr>
 <tr><td>ex:a01b;c</td><td>ex:a01b_3Bc</td><td></td></tr>
-<tr><td>ex:a01b[c</td><td>ex:a01b_5Bc</td><td>[ mapped to _5B</td></tr>
-<tr><td>ex:a01b]c</td><td>ex:a01b_5Dc</td><td>] mapped to _5D</td></tr>
+<tr><td>ex:a01b[c</td><td>ex:a01b_5Bc</td><td>Mapping of [ to _5B</td></tr>
+<tr><td>ex:a01b]c</td><td>ex:a01b_5Dc</td><td>Mapping of ] to _5D</td></tr>
 <tr><td>ex:a01b.c</td><td>ex:a01b.c</td><td>. permitted in QName</td></tr>
 <tr><td>ex:a01bc.</td><td>ex:a01bc.</td><td>. permitted at end of QName</td></tr>
 <tr><td>ex:='(),_:;[].@~</td><td>ex:__3D_27_28_29_2C___3A _3B_5B_5D._40_7E</td><td></td></tr>

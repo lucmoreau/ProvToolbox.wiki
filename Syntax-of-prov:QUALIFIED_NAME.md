@@ -9,6 +9,13 @@ However, PROV-N provides a concrete syntax for [prov:QUALIFIED_NAME](http://www.
 
 ## 2. \\-Escaping for Qualified Names
 
+The PROV-N production [PN_CHARS_ESC](http://www.w3.org/TR/prov-n/#prod-PN_CHARS_ESC) allows for 11 charcters to be escaped.
+```
+[55]  <PN_CHARS_ESC> ::= "\" ( "=" | "'" | "(" | ")" | "," | "-" | ":" | ";" | "[" | "]" | "." )
+```
+
+When converting a name to a PROV-N compliant local name [PN_LOCAL](http://www.w3.org/TR/prov-n/#prod-PN_LOCAL), ProvToolbox escapes the following characters.
+
 <table>
 <tr><td>Character in Local Name</td><td>Escaped Version</td><td>Comment</td></tr>
 <tr><td>=</td><td>\\=</td><td></td></tr>

@@ -14,7 +14,50 @@ While this suggestion may work well for applications that are in full control of
 
 This limitation was recognized by the Provenance Working Group, a beginning of solution was outlined in [email discussions](https://lists.w3.org/Archives/Public/public-prov-wg/2013May/0036.html), but never made it to the PROV-XML specification.
 
-The purpose of this document is to outline the mapping process of Qualified Names to `xsd:QName` adopted by ProvToolbox.   We recognize that this solution is our own, and in a sense, is not inter-operable. Other solutions are possible.  A future version of PROV-XML will have to specify this mapping.
+The purpose of this document is to outline the mapping process of Qualified Names to `xsd:QName` adopted by ProvToolbox.   
+
+## Mapping:
+
+<table>
+<tr><td>ex:abc ex:abc</td></tr>
+<tr><td>ex:abc01 ex:abc01</td></tr>
+<tr><td>ex:01 ex:_01</td></tr>
+<tr><td>ex: ex:_</td></tr>
+<tr><td>ex:_ ex:___</td></tr>
+<tr><td>ex:a@b ex:a_40b</td></tr>
+<tr><td>ex:a~b ex:a_7Eb</td></tr>
+<tr><td>ex:a&b ex:a_26b</td></tr>
+<tr><td>ex:a+b ex:a_2Bb</td></tr>
+<tr><td>ex:a*b ex:a_2Ab</td></tr>
+<tr><td>ex:a#b ex:a_23b</td></tr>
+<tr><td>ex:a$b ex:a_24b</td></tr>
+<tr><td>ex:a!b ex:a_21b</td></tr>
+<tr><td>ex:a01bc ex:a01bc</td></tr>
+<tr><td>ex:a01/bc ex:a01_2Fbc</td></tr>
+<tr><td>ex:a01b\c ex:a01b_5Cc</td></tr>
+<tr><td>ex:a01b=c ex:a01b_3Dc</td></tr>
+<tr><td>ex:a01b'c ex:a01b_27c</td></tr>
+<tr><td>ex:a01b(c ex:a01b_28c</td></tr>
+<tr><td>ex:a01b)c ex:a01b_29c</td></tr>
+<tr><td>ex:a01b,c ex:a01b_2Cc</td></tr>
+<tr><td>ex:a01b_c ex:a01b__c</td></tr>
+<tr><td>ex:a01b:c ex:a01b_3Ac</td></tr>
+<tr><td>ex:a01b;c ex:a01b_3Bc</td></tr>
+<tr><td>ex:a01b[c ex:a01b_5Bc</td></tr>
+<tr><td>ex:a01b]c ex:a01b_5Dc</td></tr>
+<tr><td>ex:a01b.c ex:a01b.c</td></tr>
+<tr><td>ex:a01bc. ex:a01bc.</td></tr>
+<tr><td>ex:='(),_:;[].@~ ex:__3D_27_28_29_2C___3A_3B_5B_5D._40_7E</td></tr>
+<tr><td>ex:?a\=b ex:__3Fa_5C_3Db</td></tr>
+<tr><td>ex:55348dff-4fcc-4ac2-ab56-641798c64400 ex:_55348dff-4fcc-4ac2-ab56-641798c64400</td></tr>
+<tr><td>ex:À-ÖØ-öø-˿Ͱͽ ex:À-ÖØ-öø-˿Ͱͽ</td></tr>
+</table>
+
+
+
+## Conclusion
+
+We recognize that this solution is our own, and in a sense, is not inter-operable. Other solutions are possible.  A future version of PROV-XML will have to specify this mapping.
 
 
 ##

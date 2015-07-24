@@ -29,6 +29,7 @@ When converting a name to a PROV-N compliant local name [PN_LOCAL](http://www.w3
 <tr><td>]</td><td>\]</td><td>PROV-N compliant</td></tr>
 <tr></tr>
 <tr><td>-</td><td></td><td>Is not escaped since - is accepted by PN_CHARS</td></tr> 
+<tr><td>-</td><td>\-</td><td>If local name</td></tr> 
 <tr><td>.</td><td></td><td>Is not be escaped since . is accepted by PN_CHARS inside a local name</td></tr>
 <tr><td>.</td><td>\.</td><td>If last character of a local name</td></tr>
 
@@ -37,10 +38,12 @@ When converting a name to a PROV-N compliant local name [PN_LOCAL](http://www.w3
 </table>
 
 
+## 3. ProvToolbox support
 
 
+The factory method [ProvFactory.newQualifiedName](http://openprovenance.org/java/site/latest/apidocs/org/openprovenance/prov/model/ProvFactory.html#newQualifiedName-java.lang.String-java.lang.String-java.lang.String-org.openprovenance.prov.model.ProvUtilities.BuildFlag-) expects a flag indicating whether syntactic check should be performed, whether warnings should be emitted in case of incorrect syntax, or whether an exception should be raised. This factory method expect syntactically correct local names and prefixes to be provided as input.
 
-## 5. ProvToolbox support
 
-The class [org.openprovenance.prov.model.QualifiedNameUtils](http://openprovenance.org/java/site/latest/apidocs/org/openprovenance/prov/model/QualifiedNameUtils.html) offers conversion methods implementing the encoding describe in this section.
+The class [org.openprovenance.prov.model.QualifiedNameUtils](http://openprovenance.org/java/site/latest/apidocs/org/openprovenance/prov/model/QualifiedNameUtils.html) offers conversion methods implementing the encoding describe in this document.
+
 

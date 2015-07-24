@@ -19,7 +19,7 @@ The purpose of this document is to outline the mapping process of Qualified Name
 ## Mapping:
 
 <table>
-<tr><td>prov:QUALIFIED_NAME</td><td>xsd:QName</td><td>Comment</td></tr>
+<tr><td>prov:QUALIFIED_NAME(*)</td><td>xsd:QName</td><td>Comment</td></tr>
 <tr><td>ex:abc</td><td>ex:abc</td><td></td></tr>
 <tr><td>ex:abc01</td><td>ex:abc01</td><td></td></tr>
 <tr><td>ex:01</td><td>ex:_01</td><td>QName starting by a non PN_CHAR_START to be escaped with _</td></tr>
@@ -54,6 +54,7 @@ The purpose of this document is to outline the mapping process of Qualified Name
 <tr><td>ex:À-ÖØ-öø-˿Ͱͽ</td><td>ex:À-ÖØ-öø-˿Ͱͽ</td><td></td></tr>
 </table>
 
+(*) Note that the prov:QUALIFIED_NAME column displays unescaped Qualified Names. So, the correct syntax for `ex:a01bc.` is `ex:a01bc\.` since . is not allowed in final position.
 
 ## Conclusion
 

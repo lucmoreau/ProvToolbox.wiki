@@ -89,7 +89,6 @@ The class [org.openprovenance.prov.model.QualifiedNameUtils](http://openprovenan
 
 The method [toQName()](http://openprovenance.org/java/site/prov/apidocs/org/openprovenance/prov/model/QualifiedName.html#toQName--) implements the encoding describes in Section 2.
 
-## 6. Conclusio
 ## 6. Conclusion
 
 We recognize that this solution is our own, and in a sense, is not inter-operable. Other solutions are possible.  But, one such solution  (or more) is required to support inter-operable conversions between PROV-XML and the other representations.

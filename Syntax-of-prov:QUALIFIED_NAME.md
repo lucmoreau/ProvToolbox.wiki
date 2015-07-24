@@ -28,15 +28,16 @@ When converting a name to a PROV-N compliant local name [PN_LOCAL](http://www.w3
 <tr><td>[</td><td>\[</td><td>PROV-N compliant</td></tr>
 <tr><td>]</td><td>\]</td><td>PROV-N compliant</td></tr>
 <tr></tr>
-<tr><td>-</td><td></td><td>Is not escaped since - is accepted by PN_CHARS</td></tr> 
-<tr><td>-</td><td>\-</td><td>If local name</td></tr> 
-<tr><td>.</td><td></td><td>Is not be escaped since . is accepted by PN_CHARS inside a local name</td></tr>
+<tr><td>-</td><td></td><td>(*) Is not escaped since - is accepted by PN_CHARS</td></tr> 
+<tr><td>-</td><td>\-</td><td>If local name is -</td></tr> 
+<tr><td>.</td><td></td><td>(*) Is not be escaped since . is accepted by PN_CHARS inside a local name</td></tr>
 <tr><td>.</td><td>\.</td><td>If last character of a local name</td></tr>
 
 <tr><td>&lt;</td><td></td><td>Is it an oversight in PROV-N, should we have escaped it?</td></tr>
 <tr><td>></td><td></td><td>Is it an oversight in PROV-N, should we have escaped it?</td></tr>
 </table>
 
+In the escaping procedure, the entries (*) perform no escaping, as per specified.  In the unescaping procedure, \. and \- are always converted to . and -, respectively.
 
 ## 3. ProvToolbox support
 

@@ -26,8 +26,8 @@ The purpose of this document is to outline the mapping process of Qualified Name
 
 <table>
 <tr><td>prov:QUALIFIED_NAME(*)</td><td>xsd:QName</td><td>Comment</td></tr>
-<tr><td>ex:abc</td><td>ex:abc</td><td></td></tr>
-<tr><td>ex:abc01</td><td>ex:abc01</td><td></td></tr>
+<tr><td>ex:abc</td><td>ex:abc</td><td>Provly identifier, no escaping required</td></tr>
+<tr><td>ex:abc01</td><td>ex:abc01</td><td>Provly identifier, no escaping required</td></tr>
 <tr><td>ex:01</td><td>ex:_01</td><td>QName starting by a non PN_CHAR_START to be escaped with _</td></tr>
 <tr><td>ex:</td><td>ex:_</td><td>empty local name mapped to _</td></tr>
 <tr><td>ex:_</td><td>ex:___</td><td>_ escaped, and escaped again since at the start</td></tr>
@@ -48,8 +48,8 @@ The purpose of this document is to outline the mapping process of Qualified Name
 <tr><td>ex:a01b(c</td><td>ex:a01b_28c</td><td>Mapping of ( to _28</td></tr>
 <tr><td>ex:a01b)c</td><td>ex:a01b_29c</td><td>Mapping of ) to _29</td></tr>
 <tr><td>ex:a01b,c</td><td>ex:a01b_2Cc</td><td>Mapping of , to _2C</td></tr>
-<tr><td>ex:a01b:c</td><td>ex:a01b_3Ac</td><td>>Mapping of : to _3A</td></tr>
-<tr><td>ex:a01b;c</td><td>ex:a01b_3Bc</td><td>>Mapping of ; to _3B</td></tr>
+<tr><td>ex:a01b:c</td><td>ex:a01b_3Ac</td><td>Mapping of : to _3A</td></tr>
+<tr><td>ex:a01b;c</td><td>ex:a01b_3Bc</td><td>Mapping of ; to _3B</td></tr>
 <tr><td>ex:a01b[c</td><td>ex:a01b_5Bc</td><td>Mapping of [ to _5B</td></tr>
 <tr><td>ex:a01b]c</td><td>ex:a01b_5Dc</td><td>Mapping of ] to _5D</td></tr>
 <tr><td>ex:a01b.c</td><td>ex:a01b.c</td><td>. permitted in QName</td></tr>

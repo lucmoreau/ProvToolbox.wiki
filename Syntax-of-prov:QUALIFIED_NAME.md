@@ -21,9 +21,9 @@ However, PROV-N provides a concrete syntax for [prov:QUALIFIED_NAME](http://www.
 <tr><td>[</td><td>\\[</td><td></td></tr>
 <tr><td>]</td><td>\\]</td><td></td></tr>
 <tr></tr>
-<tr><td>-</td><td></td><td>Should not be escaped since - is accepted by PN_CHARS</td></tr> 
-<tr><td>.</td><td></td><td>hould not be escaped since - is accepted by PN_CHARS, except for the last one</td></tr>
-<tr><td>\<</td><td></td><td>Is it an oversight in PROV-N, should we have escaped it?</td></tr>
+<tr><td>-</td><td></td><td>Is not escaped since - is accepted by PN_CHARS</td></tr> 
+<tr><td>.</td><td></td><td>Is not be escaped since . is accepted by PN_CHARS, except for the last one</td></tr>
+<tr><td>&lt;</td><td></td><td>Is it an oversight in PROV-N, should we have escaped it?</td></tr>
 <tr><td>></td><td></td><td>Is it an oversight in PROV-N, should we have escaped it?</td></tr>
 </table>
 

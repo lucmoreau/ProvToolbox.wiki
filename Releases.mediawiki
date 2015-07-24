@@ -1,4 +1,7 @@
-==0.6.3-SNAPSHOT==
+==0.7.1-SNAPSHOT==
+
+==0.7.0==
+
 * comparator function exposed in provconvert
 * better support for syntax checking of qualified names and QNames
 * made the xsd schema URI as known by RDF (with a hash) the default namespace

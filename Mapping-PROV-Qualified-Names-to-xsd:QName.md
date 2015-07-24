@@ -16,7 +16,11 @@ This limitation was recognized by the Provenance Working Group, a beginning of s
 
 The purpose of this document is to outline the mapping process of Qualified Names to `xsd:QName` adopted by ProvToolbox.   
 
-## 2. A Reversible Conversion
+## 2. A Reversible Encoding
+
+The suggestion outlined in [email discussions](https://lists.w3.org/Archives/Public/public-prov-wg/2013May/0036.html) was escaping Qualified Names in an unspecific way, and was relying on a separate explicit URI representation, for converting PROV-XML representations back into other PROV formats.  We felts it would negatively affect the readability of PROV-XML. 
+
+Instead, we have implemented a reversible encoding from Qualified Names to `xsd:QName`s, which allows such `xsd:QName`s to be converted back to Qualified Names.  
 
 ### 2.1 Undescore-encoding
 
@@ -26,10 +30,13 @@ After consideration, it was decided to use _ (Underscore).
 
 
 
-### 2.2 Start espaping
+### 2.2 Start escaping
 
+The first character of an `xsd:QName` local name is expected to belong to a restricted subset of characters. For instance, a local name cannot start with a digit.  Therefore, after underscore-encoding a local name, we further escape the first character with a _ (Underscore) if it not a valid start character.
 
 ## 3. Examples
+
+The following table illustrates a few conversions.
 
 <table>
 <tr><td>prov:QUALIFIED_NAME(*)</td><td>xsd:QName</td><td>Comment</td></tr>
@@ -71,9 +78,23 @@ After consideration, it was decided to use _ (Underscore).
 
 ## 4. Provly Identifiers 
 
-## 5. Conclusion
+[PROV-XML](http://www.w3.org/TR/prov-xml/#identifier-conventions) makes the following suggestion.
+> It is recommended to enhance interoperability that >provenance users strive to always use identifier schemes > that map to valid xsd:QNames and URIs.
 
-We recognize that this solution is our own, and in a sense, is not inter-operable. Other solutions are possible.  A future version of PROV-XML will have to specify this mapping.
+We call these "provly identifiers". For instance ex:ab01 is a "provly identifier", since it is both a PROV-N Qualified Name and a `xsd:QName`.
+
+## 5. ProvToolbox support
+
+The class [org.openprovenance.prov.model.QualifiedNameUtils](http://openprovenance.org/java/site/latest/apidocs/org/openprovenance/prov/model/QualifiedNameUtils.html) offers conversion methods implementing the encoding describe in this section.
+
+The method [toQName()](http://openprovenance.org/java/site/prov/apidocs/org/openprovenance/prov/model/QualifiedName.html#toQName--) implements the encoding describes in Section 2.
+
+## 6. Conclusio
+## 6. Conclusion
+
+We recognize that this solution is our own, and in a sense, is not inter-operable. Other solutions are possible.  But, one such solution  (or more) is required to support inter-operable conversions between PROV-XML and the other representations.
+
+A future version of PROV-XML will have to specify this mapping.
 
 
 ##

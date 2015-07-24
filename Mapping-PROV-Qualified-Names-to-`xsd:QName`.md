@@ -1,5 +1,5 @@
 # Mapping PROV Qualified Names to `xsd:QName`
-## Introduction
+## 1. Introduction
 
 PROV-DM defines a PROV Identifier as a [_Qualified Name_](http://www.w3.org/TR/prov-dm/#term-qualified-name) with the following definition: _A qualified name is a name subject to namespace interpretation. It consists of a namespace, denoted by an optional prefix, and a local name_. PROV-DM stipulates that a qualified name can be mapped into an IRI by concatenating the IRI associated with the prefix and the local part.
 
@@ -16,7 +16,13 @@ This limitation was recognized by the Provenance Working Group, a beginning of s
 
 The purpose of this document is to outline the mapping process of Qualified Names to `xsd:QName` adopted by ProvToolbox.   
 
-## Mapping:
+## 2. A Reversible Conversion
+
+### 2.1 Undescore-encoding
+### 2.2 Start espaping
+
+
+## 3. Examples
 
 <table>
 <tr><td>prov:QUALIFIED_NAME(*)</td><td>xsd:QName</td><td>Comment</td></tr>
@@ -56,7 +62,9 @@ The purpose of this document is to outline the mapping process of Qualified Name
 
 (*) Note that the prov:QUALIFIED_NAME column displays unescaped Qualified Names. So, the correct syntax for `ex:a01bc.` is `ex:a01bc\.` since . is not allowed in final position.
 
-## Conclusion
+## 4. Provly Identifiers 
+
+## 5. Conclusion
 
 We recognize that this solution is our own, and in a sense, is not inter-operable. Other solutions are possible.  A future version of PROV-XML will have to specify this mapping.
 

@@ -34,5 +34,8 @@ RDF concepts itself states that `xsd:QName` is amongst the xsd datatypes that sh
 For this reason, ProvToolbox introduces `org.openprovenance.prov.model.QualifiedName` and prefers using it over `javax.xml.namespace.QName` (even though they have similar constructors and accessors).
 
 ## Syntax of Qualified Names
+
+See https://github.com/lucmoreau/ProvToolbox/wiki/Syntax-of-prov:QUALIFIED_NAME.
+
 ## Syntax of QName
 

@@ -18,18 +18,20 @@ When converting a name to a PROV-N compliant local name [PN_LOCAL](http://www.w3
 
 <table>
 <tr><td>Character in Local Name</td><td>Escaped Version</td><td>Comment</td></tr>
-<tr><td>=</td><td>\\=</td><td></td></tr>
-<tr><td>'</td><td>\\'</td><td></td></tr>
-<tr><td>(</td><td>\\(</td><td></td></tr>
-<tr><td>)</td><td>\\)</td><td></td></tr>
-<tr><td>,</td><td>\\,</td><td></td></tr>
-<tr><td>:</td><td>\\:</td><td></td></tr>
-<tr><td>;</td><td>\\;</td><td></td></tr>
-<tr><td>[</td><td>\\[</td><td></td></tr>
-<tr><td>]</td><td>\\]</td><td></td></tr>
+<tr><td>=</td><td>\=</td><td>PROV-N compliant</td></tr>
+<tr><td>'</td><td>\'</td><td>PROV-N compliant</td></tr>
+<tr><td>(</td><td>\(</td><td>PROV-N compliant</td></tr>
+<tr><td>)</td><td>\)</td><td>PROV-N compliant</td></tr>
+<tr><td>,</td><td>\,</td><td>PROV-N compliant</td></tr>
+<tr><td>:</td><td>\:</td><td>PROV-N compliant</td></tr>
+<tr><td>;</td><td>\;</td><td>PROV-N compliant</td></tr>
+<tr><td>[</td><td>\[</td><td>PROV-N compliant</td></tr>
+<tr><td>]</td><td>\]</td><td>PROV-N compliant</td></tr>
 <tr></tr>
 <tr><td>-</td><td></td><td>Is not escaped since - is accepted by PN_CHARS</td></tr> 
-<tr><td>.</td><td></td><td>Is not be escaped since . is accepted by PN_CHARS, except for the last one</td></tr>
+<tr><td>.</td><td></td><td>Is not be escaped since . is accepted by PN_CHARS inside a local name</td></tr>
+<tr><td>.</td><td>\.</td><td>If last character of a local name</td></tr>
+
 <tr><td>&lt;</td><td></td><td>Is it an oversight in PROV-N, should we have escaped it?</td></tr>
 <tr><td>></td><td></td><td>Is it an oversight in PROV-N, should we have escaped it?</td></tr>
 </table>

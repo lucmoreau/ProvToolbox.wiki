@@ -7,7 +7,7 @@ PROV-DM defines a PROV Identifier as a [_Qualified Name_](http://www.w3.org/TR/p
 
 However, PROV-N provides a concrete syntax for [prov:QUALIFIED_NAME](http://www.w3.org/TR/prov-n/#prod-QUALIFIED_NAME), further noting that a PROV-N qualified name QUALIFIED_NAME can be mapped to a valid IRI [RFC3987] by concatenating the namespace denoted its local name to the local name, whose \-escaped characters have been unescaped by dropping the character '\' (backslash).  Before 0.7.0, ProvToolbox was not providing any support for this type of escaping.
 
-## 2. \-Escaping for Qualified Names
+## 2. \\-Escaping for Qualified Names
 
 <table>
 <tr><td>Character in Local Name</td><td>Escaped Version</td><td>Comment</td></tr>
@@ -23,7 +23,7 @@ However, PROV-N provides a concrete syntax for [prov:QUALIFIED_NAME](http://www.
 <tr></tr>
 <tr><td>-</td><td></td><td>Should not be escaped since - is accepted by PN_CHARS</td></tr> 
 <tr><td>.</td><td></td><td>hould not be escaped since - is accepted by PN_CHARS, except for the last one</td></tr>
-<tr><td>`<`</td><td></td><td>Is it an oversight in PROV-N, should we have escaped it?</td></tr>
+<tr><td>\<</td><td></td><td>Is it an oversight in PROV-N, should we have escaped it?</td></tr>
 <tr><td>></td><td></td><td>Is it an oversight in PROV-N, should we have escaped it?</td></tr>
 </table>
 

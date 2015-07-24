@@ -18,19 +18,19 @@ The purpose of this document is to outline the mapping process of Qualified Name
 
 ## 2. A Reversible Encoding
 
-The suggestion outlined in [email discussions](https://lists.w3.org/Archives/Public/public-prov-wg/2013May/0036.html) was escaping Qualified Names in an unspecific way, and was relying on a separate explicit URI representation, for converting PROV-XML representations back into other PROV formats.  We felts it would negatively affect the readability of PROV-XML. 
+The suggestion outlined in [email discussions](https://lists.w3.org/Archives/Public/public-prov-wg/2013May/0036.html) was escaping Qualified Names in an unspecified way, and was relying on a separate explicit URI representation, for converting PROV-XML representations back into other PROV formats.  Based on experience with ProvToolbox, we felt it would negatively affect the readability of PROV-XML. 
 
-Instead, we have implemented a reversible encoding from Qualified Names to `xsd:QName`s, which allows such `xsd:QName`s to be converted back to Qualified Names.  
+Instead, we have implemented a reversible encoding from Qualified Name to `xsd:QName`, which allows such `xsd:QName` to be converted back to Qualified Name.  
 
-### 2.1 Undescore-encoding
+### 2.1 Underscore-encoding
 
-There already exists an encoding scheme that is reversible: [Percent encoding](https://en.wikipedia.org/wiki/Percent-encoding) as used in URIs.  However, the character % is not valid in xsd:QNames. So, instead, we had to choose a character that is valid in local names and was not too frequently used,  because itself would have to be escaped.
+There already exists an encoding scheme that is reversible: [Percent encoding](https://en.wikipedia.org/wiki/Percent-encoding) as used in URIs.  However, the character % is not valid in `xsd:QName`. So, instead, we had to choose a character that is valid in local names and was not too frequently used,  because itself would have to be escaped.
 
 After consideration, it was decided to use _ (Underscore).
 
 
 
-### 2.2 Start escaping
+### 2.2 Start-escaping
 
 The first character of an `xsd:QName` local name is expected to belong to a restricted subset of characters. For instance, a local name cannot start with a digit.  Therefore, after underscore-encoding a local name, we further escape the first character with a _ (Underscore) if it not a valid start character.
 
@@ -54,7 +54,6 @@ The following table illustrates a few conversions.
 <tr><td>ex:a#b</td><td>ex:a_23b</td><td>Mapping of # to _23</td></tr>
 <tr><td>ex:a$b</td><td>ex:a_24b</td><td>Mapping of $ to _24</td></tr>
 <tr><td>ex:a!b</td><td>ex:a_21b</td><td>Mapping of ! to _21b</td></tr>
-<tr><td>ex:a01bc</td><td>ex:a01bc</td><td>Mapping of to </td></tr>
 <tr><td>ex:a01/bc</td><td>ex:a01_2Fbc</td><td>Mapping of / to _2F</td></tr>
 <tr><td>ex:a01b\c</td><td>ex:a01b_5Cc</td><td>Mapping of \ to _5C</td></tr>
 <tr><td>ex:a01b=c</td><td>ex:a01b_3Dc</td><td>Mapping of = to _3D</td></tr>
@@ -69,7 +68,7 @@ The following table illustrates a few conversions.
 <tr><td>ex:a01b.c</td><td>ex:a01b.c</td><td>. permitted in QName</td></tr>
 <tr><td>ex:a01bc.</td><td>ex:a01bc.</td><td>. permitted at end of QName</td></tr>
 <tr><td>ex:='(),_:;[].@~</td><td>ex:__3D_27_28_29_2C___3A _3B_5B_5D._40_7E</td><td>Escape them all except .</td></tr>
-<tr><td>ex:?a\=b</td><td>ex:__3Fa_5C_3Db</td><td></td></tr>
+<tr><td>ex:?a\=b</td><td>ex:__3Fa_5C_3Db</td><td>Escape symbols</td></tr>
 <tr><td>ex:55348dff-4fcc-4ac2-ab56-641798c64400</td><td>ex:_55348dff-4fcc-4ac2-ab56-641798c64400</td><td>Escaping of a UUID-like QualifiedName</td></tr>
 <tr><td>ex:À-ÖØ-öø-˿Ͱͽ</td><td>ex:À-ÖØ-öø-˿Ͱͽ</td><td>Support for Unicode</td></tr>
 </table>
@@ -93,7 +92,9 @@ The method [toQName()](http://openprovenance.org/java/site/prov/apidocs/org/open
 
 We recognize that this solution is our own, and in a sense, is not inter-operable. Other solutions are possible.  But, one such solution  (or more) is required to support inter-operable conversions between PROV-XML and the other representations.
 
-A future version of PROV-XML will have to specify this mapping.
+A consequence of releasing ProvToolbox 0.7.0 with support for this encoding is that PROV-XML documents previously generated may not be readable if they don't support this encoding.
+
+A future version of PROV will have to specify the mapping between PROV representations, and specifically, will have to address the mapping of PROV-N identifier to xsd:QName, as mandated by PROV-XML. The solution presented here will be an input to this standardization effort.
 
 
 ##

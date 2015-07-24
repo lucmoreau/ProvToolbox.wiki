@@ -12,7 +12,7 @@ A further note adds:
 
 While this suggestion may work well for applications that are in full control of the design of their identifiers, this suggestion is not workable for applications, such as ProvToolbox, expected to consume arbitrary provenance in arbitrary representations. Any form of URI needs to be mapped to a Qualified Name for PROV-N and to an `xsd:QName` for PROV-XML.
 
-This limitation was recognized by the Provenance Working Group, a beginning of solution was outlined in [email discussions]{https://lists.w3.org/Archives/Public/public-prov-wg/2013May/0036.html}, but never made it to the PROV-XML specification.
+This limitation was recognized by the Provenance Working Group, a beginning of solution was outlined in [email discussions](https://lists.w3.org/Archives/Public/public-prov-wg/2013May/0036.html), but never made it to the PROV-XML specification.
 
 The purpose of this document is to outline the mapping process of Qualified Names to `xsd:QName` adopted by ProvToolbox.   We recognize that this solution is our own, and in a sense, is not inter-operable. Other solutions are possible.  A future version of PROV-XML will have to specify this mapping.
 

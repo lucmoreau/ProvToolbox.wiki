@@ -33,6 +33,32 @@ RDF concepts itself states that `xsd:QName` is amongst the xsd datatypes that sh
 
 For this reason, ProvToolbox introduces `org.openprovenance.prov.model.QualifiedName` and prefers using it over `javax.xml.namespace.QName` (even though they have similar constructors and accessors).
 
+Having said this, how should the following example be understood:
+```
+document
+prefix ex <http://example.org/>
+entity(ex:a,[ex:attr="ex:hello" %% xsd:QName])
+endDocument
+```
+Currently, a conversion to PROV-XML results in:
+```
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<prov:document xmlns:prov="http://www.w3.org/ns/prov#" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:ex="http://example.org/">
+    <prov:entity prov:id="ex:a">
+        <ex:attr xsi:type="xsd:QName">ex:hello</ex:attr>
+    </prov:entity>
+</prov:document>
+```
+This PROV-XML document, when converted back to PROV-N, gives:
+```
+document
+prefix ex <http://example.org/>
+entity(ex:a,[ex:attr = 'ex:hello'])
+endDocument
+```
+So the PROV-N parser is permissive. 
+
+
 ## Syntax of Qualified Names
 
 See https://github.com/lucmoreau/ProvToolbox/wiki/Syntax-of-prov:QUALIFIED_NAME.

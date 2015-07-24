@@ -19,6 +19,13 @@ The purpose of this document is to outline the mapping process of Qualified Name
 ## 2. A Reversible Conversion
 
 ### 2.1 Undescore-encoding
+
+There already exists an encoding scheme that is reversible: [Percent encoding](https://en.wikipedia.org/wiki/Percent-encoding) as used in URIs.  However, the character % is not valid in xsd:QNames. So, instead, we had to choose a character that is valid in local names and was not too frequently used,  because itself would have to be escaped.
+
+After consideration, it was decided to use _ (Underscore).
+
+
+
 ### 2.2 Start espaping
 
 

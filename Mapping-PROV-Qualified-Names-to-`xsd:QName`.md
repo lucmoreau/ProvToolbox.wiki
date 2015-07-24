@@ -19,38 +19,38 @@ The purpose of this document is to outline the mapping process of Qualified Name
 ## Mapping:
 
 <table>
-<tr><td>ex:abc ex:abc</td></tr>
-<tr><td>ex:abc01 ex:abc01</td></tr>
-<tr><td>ex:01 ex:_01</td></tr>
-<tr><td>ex: ex:_</td></tr>
-<tr><td>ex:_ ex:___</td></tr>
-<tr><td>ex:a@b ex:a_40b</td></tr>
-<tr><td>ex:a~b ex:a_7Eb</td></tr>
-<tr><td>ex:a&b ex:a_26b</td></tr>
-<tr><td>ex:a+b ex:a_2Bb</td></tr>
-<tr><td>ex:a*b ex:a_2Ab</td></tr>
-<tr><td>ex:a#b ex:a_23b</td></tr>
-<tr><td>ex:a$b ex:a_24b</td></tr>
-<tr><td>ex:a!b ex:a_21b</td></tr>
-<tr><td>ex:a01bc ex:a01bc</td></tr>
-<tr><td>ex:a01/bc ex:a01_2Fbc</td></tr>
-<tr><td>ex:a01b\c ex:a01b_5Cc</td></tr>
-<tr><td>ex:a01b=c ex:a01b_3Dc</td></tr>
-<tr><td>ex:a01b'c ex:a01b_27c</td></tr>
-<tr><td>ex:a01b(c ex:a01b_28c</td></tr>
-<tr><td>ex:a01b)c ex:a01b_29c</td></tr>
-<tr><td>ex:a01b,c ex:a01b_2Cc</td></tr>
-<tr><td>ex:a01b_c ex:a01b__c</td></tr>
-<tr><td>ex:a01b:c ex:a01b_3Ac</td></tr>
-<tr><td>ex:a01b;c ex:a01b_3Bc</td></tr>
-<tr><td>ex:a01b[c ex:a01b_5Bc</td></tr>
-<tr><td>ex:a01b]c ex:a01b_5Dc</td></tr>
-<tr><td>ex:a01b.c ex:a01b.c</td></tr>
-<tr><td>ex:a01bc. ex:a01bc.</td></tr>
-<tr><td>ex:='(),_:;[].@~ ex:__3D_27_28_29_2C___3A_3B_5B_5D._40_7E</td></tr>
-<tr><td>ex:?a\=b ex:__3Fa_5C_3Db</td></tr>
-<tr><td>ex:55348dff-4fcc-4ac2-ab56-641798c64400 ex:_55348dff-4fcc-4ac2-ab56-641798c64400</td></tr>
-<tr><td>ex:À-ÖØ-öø-˿Ͱͽ ex:À-ÖØ-öø-˿Ͱͽ</td></tr>
+<tr><td>ex:abc</td><td>ex:abc</td></tr>
+<tr><td>ex:abc01</td><td>ex:abc01</td></tr>
+<tr><td>ex:01</td><td>ex:_01</td></tr>
+<tr><td>ex:</td><td>ex:_</td></tr>
+<tr><td>ex:_</td><td>ex:___</td></tr>
+<tr><td>ex:a@b</td><td>ex:a_40b</td></tr>
+<tr><td>ex:a~b</td><td>ex:a_7Eb</td></tr>
+<tr><td>ex:a&b</td><td>ex:a_26b</td></tr>
+<tr><td>ex:a+b</td><td>ex:a_2Bb</td></tr>
+<tr><td>ex:a*b</td><td>ex:a_2Ab</td></tr>
+<tr><td>ex:a#b</td><td>ex:a_23b</td></tr>
+<tr><td>ex:a$b</td><td>ex:a_24b</td></tr>
+<tr><td>ex:a!b</td><td>ex:a_21b</td></tr>
+<tr><td>ex:a01bc</td><td>ex:a01bc</td></tr>
+<tr><td>ex:a01/bc</td><td>ex:a01_2Fbc</td></tr>
+<tr><td>ex:a01b\c</td><td>ex:a01b_5Cc</td></tr>
+<tr><td>ex:a01b=c</td><td>ex:a01b_3Dc</td></tr>
+<tr><td>ex:a01b'c</td><td>ex:a01b_27c</td></tr>
+<tr><td>ex:a01b(c</td><td>ex:a01b_28c</td></tr>
+<tr><td>ex:a01b)c</td><td>ex:a01b_29c</td></tr>
+<tr><td>ex:a01b,c</td><td>ex:a01b_2Cc</td></tr>
+<tr><td>ex:a01b_c</td><td>ex:a01b__c</td></tr>
+<tr><td>ex:a01b:c</td><td>ex:a01b_3Ac</td></tr>
+<tr><td>ex:a01b;c</td><td>ex:a01b_3Bc</td></tr>
+<tr><td>ex:a01b[c</td><td>ex:a01b_5Bc</td></tr>
+<tr><td>ex:a01b]c</td><td>ex:a01b_5Dc</td></tr>
+<tr><td>ex:a01b.c</td><td>ex:a01b.c</td></tr>
+<tr><td>ex:a01bc.</td><td>ex:a01bc.</td></tr>
+<tr><td>ex:='(),_:;[].@~</td><td>ex:__3D_27_28_29_2C___3A_3B_5B_5D._40_7E</td></tr>
+<tr><td>ex:?a\=b</td><td>ex:__3Fa_5C_3Db</td></tr>
+<tr><td>ex:55348dff-4fcc-4ac2-ab56-641798c64400</td><td>ex:_55348dff-4fcc-4ac2-ab56-641798c64400</td></tr>
+<tr><td>ex:À-ÖØ-öø-˿Ͱͽ</td><td>ex:À-ÖØ-öø-˿Ͱͽ</td></tr>
 </table>
 
 

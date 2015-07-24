@@ -46,4 +46,10 @@ The factory method [ProvFactory.newQualifiedName](http://openprovenance.org/java
 
 The class [org.openprovenance.prov.model.QualifiedNameUtils](http://openprovenance.org/java/site/latest/apidocs/org/openprovenance/prov/model/QualifiedNameUtils.html) offers conversion methods implementing the encoding describe in this document.
 
+## 4. Conclusion
+
+Before 0.7.0, ProvToolbox ignored the exact syntax of prov:QUALIFIED_NAME. It meant that ProvToolbox failed to interoperate properly.
+
+A consequence of releasing ProvToolbox 0.7.0 with support for this syntax is that PROV-N documents previously generated may not be readable if they don't already support this encoding.
+
 

@@ -10,6 +10,7 @@ However, PROV-N provides a concrete syntax for [prov:QUALIFIED_NAME](http://www.
 ## 2. \-Escaping for Qualified Names
 
 <table>
+<tr><td>Character in Local Name</td><td>Escaped Version</td><td>Comment</td></tr>
 <tr><td>=</td><td>\\=</td><td></td></tr>
 <tr><td>'</td><td>\\'</td><td></td></tr>
 <tr><td>(</td><td>\\(</td><td></td></tr>
@@ -22,7 +23,7 @@ However, PROV-N provides a concrete syntax for [prov:QUALIFIED_NAME](http://www.
 <tr></tr>
 <tr><td>-</td><td></td><td>Should not be escaped since - is accepted by PN_CHARS</td></tr> 
 <tr><td>.</td><td></td><td>hould not be escaped since - is accepted by PN_CHARS, except for the last one</td></tr>
-<tr><td><</td><td></td><td>Is it an oversight in PROV-N, should we have escaped it?</td></tr>
+<tr><td>`<`</td><td></td><td>Is it an oversight in PROV-N, should we have escaped it?</td></tr>
 <tr><td>></td><td></td><td>Is it an oversight in PROV-N, should we have escaped it?</td></tr>
 </table>
 

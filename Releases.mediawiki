@@ -1,5 +1,10 @@
 ==0.7.1-SNAPSHOT==
 
+* Debian package .deb binary release
+* prov-dot: update of visualization to support summaries size of nodes/edges
+* prov-dot: updated provtoolbox namespace
+* prov-xml: updated sql persistence, xml local name encoding
+
 ==0.7.0==
 
 * comparator function exposed in provconvert

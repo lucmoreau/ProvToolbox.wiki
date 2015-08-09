@@ -23,12 +23,18 @@ Thanks to Satra (see https://github.com/lucmoreau/ProvToolbox/issues/44#issuecom
 
 
 # Installing Binary Release
-Latest release `0.7.0`. Details from [[Releases]].
+Latest release `0.7.1`. Details from [[Releases]].
 
-We now offer an RPM (Red-Hat Package Manager) for binary release. Using the rpm command, one can now install provconvert with:
+* RPM (Red-Hat Package Manager)  binary release:
 
 ```
-rpm -U https://repo1.maven.org/maven2/org/openprovenance/prov/toolbox/0.7.0/toolbox-0.7.0-rpm.rpm
+rpm -U https://repo1.maven.org/maven2/org/openprovenance/prov/toolbox/0.7.1/toolbox-0.7.1-rpm.rpm
+```
+
+* Debian binary 
+
+```
+dpkg --install https://repo1.maven.org/maven2/org/openprovenance/prov/toolbox/0.7.1/toolbox-0.7.1.deb
 ```
 
 Otherwise, there is no installer per se, but there is a zip archive, containing a binary executable  `provconvert` in the bin/ subdirectory. The latest binary release can be found at:

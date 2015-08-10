@@ -34,7 +34,9 @@ rpm -U https://repo1.maven.org/maven2/org/openprovenance/prov/toolbox/0.7.1/tool
 * Debian binary 
 
 ```
-dpkg --install https://repo1.maven.org/maven2/org/openprovenance/prov/toolbox/0.7.1/toolbox-0.7.1.deb
+rpm -U https://repo1.maven.org/maven2/org/openprovenance/prov/toolbox/0.7.1/toolbox-0.7.1.deb
+dpkg --install toolbox-0.7.1.deb
+
 ```
 
 Otherwise, there is no installer per se, but there is a zip archive, containing a binary executable  `provconvert` in the bin/ subdirectory. The latest binary release can be found at:

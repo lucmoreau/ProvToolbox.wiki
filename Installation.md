@@ -51,7 +51,9 @@ Otherwise, there is no installer per se, but there is a zip archive, containing 
 A service wrapping ProvToolbox and provconvert and offering a REST API to access the functionality
 * https://provenance.ecs.soton.ac.uk/validator/view/translator.html
 
-# Man pages: https://github.com/lucmoreau/ProvToolbox/wiki/provconvert
+# Man pages
+
+https://github.com/lucmoreau/ProvToolbox/wiki/provconvert
 
 
 # Maven repository

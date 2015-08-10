@@ -34,7 +34,7 @@ rpm -U https://repo1.maven.org/maven2/org/openprovenance/prov/toolbox/0.7.1/tool
 * Debian binary 
 
 ```
-rpm -U https://repo1.maven.org/maven2/org/openprovenance/prov/toolbox/0.7.1/toolbox-0.7.1.deb
+wget https://repo1.maven.org/maven2/org/openprovenance/prov/toolbox/0.7.1/toolbox-0.7.1.deb
 dpkg --install toolbox-0.7.1.deb
 
 ```

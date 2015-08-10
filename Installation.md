@@ -46,9 +46,12 @@ Otherwise, there is no installer per se, but there is a zip archive, containing 
 * http://search.maven.org/remotecontent?filepath=org/openprovenance/prov/toolbox/0.6.1/toolbox-0.6.1-release.zip
 * http://openprovenance.org/java/maven-releases/org/openprovenance/prov/toolbox/0.6.0/toolbox-0.6.0-release.zip
 
+# Online Service
 
+A service wrapping ProvToolbox and provconvert and offering a REST API to access the functionality
+* https://provenance.ecs.soton.ac.uk/validator/view/translator.html
 
-Man pages: https://github.com/lucmoreau/ProvToolbox/wiki/provconvert
+# Man pages: https://github.com/lucmoreau/ProvToolbox/wiki/provconvert
 
 
 # Maven repository

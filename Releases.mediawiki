@@ -1,6 +1,7 @@
 ==0.7.2-SNAPSHOT==
 
-* ...
+* prov-json: fixed prov:InternationalizedString and refactoring
+* test suite generation for SSI interoperability harness
 
 ==0.7.1==
 

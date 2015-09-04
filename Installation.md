@@ -3,6 +3,9 @@ To build ProvToolbox, you need the following to be available in your executable 
 * `xmllint`: the xmllint, xml schema validator, needs to be in the path for prov-xml to compile
 * `dot`: the dot executable (graphiz) needs to be in the path for prov-dot to compile
 
+On linux:
+* `rpm`: to create rpm files
+* `genisomage`: to create dmg image for macos x
 
 # Building from source
 

@@ -4,6 +4,7 @@
 * test suite generation for SSI interoperability harness
 * fixed bug with rdf:XMLLiteral
 * prov-template: option to filter out statements in which (non-attributes) variables have not been expanded
+* prov-template: added return code for unexpanded variables (when using -allpanded option)
 * changed name of artifact: toolbox -> provconvert
 * installer for `provconvert` on macosx
 

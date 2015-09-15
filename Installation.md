@@ -26,23 +26,30 @@ Thanks to Satra (see https://github.com/lucmoreau/ProvToolbox/issues/44#issuecom
 
 
 # Installing Binary Release
-Latest release `0.7.1`. Details from [[Releases]].
+Latest release `0.7.2`. Details from [[Releases]].
 
 * RPM (Red-Hat Package Manager)  binary release:
 
 ```
-rpm -U https://repo1.maven.org/maven2/org/openprovenance/prov/toolbox/0.7.1/toolbox-0.7.1-rpm.rpm
+rpm -U https://repo1.maven.org/maven2/org/openprovenance/prov/provconvert/0.7.2/provconvert-0.7.2-rpm.rpm
 ```
+
+(note you may have to remove toolbox-0.7.1 if it was installed, as the name of the artifact has changed.)
 
 * Debian binary 
 
 ```
-wget https://repo1.maven.org/maven2/org/openprovenance/prov/toolbox/0.7.1/toolbox-0.7.1.deb
-dpkg --install toolbox-0.7.1.deb
+wget https://repo1.maven.org/maven2/org/openprovenance/prov/provconvert/0.7.2/provconvert-0.7.2.deb
+dpkg --install provconvert-0.7.2.deb
 
 ```
 
-Otherwise, there is no installer per se, but there is a zip archive, containing a binary executable  `provconvert` in the bin/ subdirectory. The latest binary release can be found at:
+* MacOS X installer  
+
+See http://openprovenance.org/java/installer/provconvert-0.7.2.dmg
+
+* Otherwise, there is no installer per se, but there is a zip archive, containing a binary executable  `provconvert` in the bin/ subdirectory. The latest binary release can be found at:
+* http://search.maven.org/remotecontent?filepath=org/openprovenance/prov/provconvert/0.7.2/provconvert-0.7.2-release.zip
 * http://search.maven.org/remotecontent?filepath=org/openprovenance/prov/toolbox/0.7.1/toolbox-0.7.1-release.zip
 * http://search.maven.org/remotecontent?filepath=org/openprovenance/prov/toolbox/0.7.0/toolbox-0.7.0-release.zip
 * http://search.maven.org/remotecontent?filepath=org/openprovenance/prov/toolbox/0.6.2/toolbox-0.6.2-release.zip
@@ -65,6 +72,7 @@ ProvToolbox is now deployed on Maven central. There is no need to configure repo
 
 # Javadoc
 
+* http://openprovenance.org/java/site/0_7_2/apidocs/
 * http://openprovenance.org/java/site/0_7_1/apidocs/
 * http://openprovenance.org/java/site/0_7_0/apidocs/
 * http://openprovenance.org/java/site/0_6_2/apidocs/

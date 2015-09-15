@@ -1,4 +1,4 @@
-# Requirements
+# 1. Requirements
 To build ProvToolbox, you need the following to be available in your executable PATH:
 * `xmllint`: the xmllint, xml schema validator, needs to be in the path for prov-xml to compile
 * `dot`: the dot executable (graphiz) needs to be in the path for prov-dot to compile
@@ -7,12 +7,12 @@ On linux:
 * `rpm`: to create rpm files
 * `genisomage`: to create dmg image for macos x
 
-# Building from source
+# 2. Building from source
 
 To install from source, you need to checkout the source code and compile, by running
 `mvn clean install`. 
 
-## Building on MacOSX
+## 2.1 Building on MacOSX
 
 Installation on MacOSX requires the following configuration:
 
@@ -25,10 +25,10 @@ Thanks to Satra (see https://github.com/lucmoreau/ProvToolbox/issues/44#issuecom
 
 
 
-# Installing Binary Release
+# 3. Installing Binary Release
 Latest release `0.7.2`. Details from [[Releases]].
 
-* RPM (Red-Hat Package Manager)  binary release:
+## 3.1 RPM (Red-Hat Package Manager)  binary release
 
 ```
 rpm -U https://repo1.maven.org/maven2/org/openprovenance/prov/provconvert/0.7.2/provconvert-0.7.2-rpm.rpm
@@ -36,7 +36,7 @@ rpm -U https://repo1.maven.org/maven2/org/openprovenance/prov/provconvert/0.7.2/
 
 (note you may have to remove toolbox-0.7.1 if it was installed, as the name of the artifact has changed.)
 
-* Debian binary 
+## 3.2 Debian binary 
 
 ```
 wget https://repo1.maven.org/maven2/org/openprovenance/prov/provconvert/0.7.2/provconvert-0.7.2.deb
@@ -44,11 +44,13 @@ dpkg --install provconvert-0.7.2.deb
 
 ```
 
-* MacOS X installer  
+## 3.3 MacOS X installer  
 
 See http://openprovenance.org/java/installer/provconvert-0.7.2.dmg
 
-* Otherwise, there is no installer per se, but there is a zip archive, containing a binary executable  `provconvert` in the bin/ subdirectory. The latest binary release can be found at:
+## 3.4 Other Platforms
+
+Otherwise, there is no installer per se, but there is a zip archive, containing a binary executable  `provconvert` in the bin/ subdirectory. The latest binary release can be found at:
 * http://search.maven.org/remotecontent?filepath=org/openprovenance/prov/provconvert/0.7.2/provconvert-0.7.2-release.zip
 * http://search.maven.org/remotecontent?filepath=org/openprovenance/prov/toolbox/0.7.1/toolbox-0.7.1-release.zip
 * http://search.maven.org/remotecontent?filepath=org/openprovenance/prov/toolbox/0.7.0/toolbox-0.7.0-release.zip
@@ -56,21 +58,21 @@ See http://openprovenance.org/java/installer/provconvert-0.7.2.dmg
 * http://search.maven.org/remotecontent?filepath=org/openprovenance/prov/toolbox/0.6.1/toolbox-0.6.1-release.zip
 * http://openprovenance.org/java/maven-releases/org/openprovenance/prov/toolbox/0.6.0/toolbox-0.6.0-release.zip
 
-# Online Service
+# 4. Online Service
 
 A service wrapping ProvToolbox and provconvert and offering a REST API to access the functionality
 * https://provenance.ecs.soton.ac.uk/validator/view/translator.html
 
-# Man pages
+# 5. Man pages
 
 https://github.com/lucmoreau/ProvToolbox/wiki/provconvert
 
 
-# Maven repository
+# 6. Maven repository
 
 ProvToolbox is now deployed on Maven central. There is no need to configure repositories.
 
-# Javadoc
+# 7. Javadoc
 
 * http://openprovenance.org/java/site/0_7_2/apidocs/
 * http://openprovenance.org/java/site/0_7_1/apidocs/
@@ -78,7 +80,7 @@ ProvToolbox is now deployed on Maven central. There is no need to configure repo
 * http://openprovenance.org/java/site/0_6_2/apidocs/
 
 
-# Key Dependencies
+# 8. Key Dependencies
 * For the XML representation, ProvToolbox relies on JAXB converting beans to xml and vice-versa.
 * For the RDF representation, ProvToolbox relies on Sesame
 * For the PROV-N representation, ProvToolbox relies on ANTLR, a parser generator converting a [Grammar for PROV-N] (https://github.com/lucmoreau/ProvToolbox/blob/master/prov-n/src/main/antlr3/org/openprovenance/prov/notation/PROV_N.g) into a Java parser.

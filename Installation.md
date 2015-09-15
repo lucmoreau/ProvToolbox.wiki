@@ -7,6 +7,8 @@ On linux:
 * `rpm`: to create rpm files
 * `genisomage`: to create dmg image for macos x
 
+The Travis configuration file lists explicit dependencies for a successful build https://github.com/lucmoreau/ProvToolbox/blob/master/.travis.yml
+
 # 2. Building from source
 
 To install from source, you need to checkout the source code and compile, by running

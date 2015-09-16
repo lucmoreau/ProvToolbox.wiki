@@ -50,6 +50,8 @@ dpkg --install provconvert-0.7.2.deb
 
 See http://openprovenance.org/java/installer/provconvert-0.7.2.dmg
 
+(Note that your setting should allow applications to be installed from anywhere.)
+
 ## 3.4 Other Platforms
 
 Otherwise, there is no installer per se, but there is a zip archive, containing a binary executable  `provconvert` in the bin/ subdirectory. The latest binary release can be found at:

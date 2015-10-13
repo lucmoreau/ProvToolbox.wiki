@@ -1,6 +1,7 @@
 ==0.7.3-SNAPSHOT==
 
-* 
+* prov-model, support for in extension namespace, support for Qualified versions of alternate, specialization, membership, to allow summariser to annotate these relations with weight information. Serialization to xml and provn is work in progress, not supported in prov-json and prov-sql yet. No parsing yet.
+
 ==0.7.2==
 
 * prov-json: fixed prov:InternationalizedString and refactoring

@@ -1,7 +1,7 @@
 # 1. Requirements
 To build ProvToolbox, you need the following to be available in your executable PATH:
 * `xmllint`: the xmllint, xml schema validator, needs to be in the path for prov-xml to compile
-* `dot`: the dot executable (graphiz) needs to be in the path for prov-dot to compile
+* `dot`: the dot executable (graphviz) needs to be in the path for prov-dot to compile
 
 On linux:
 * `rpm`: to create rpm files

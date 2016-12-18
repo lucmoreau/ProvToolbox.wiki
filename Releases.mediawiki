@@ -4,6 +4,7 @@
 * prov-template: support for JSON bindings, bindings bean generator, new tutorials partial template extension. Support functionality in paper submission.
 * bug fixes
 ** #149: dependency update
+** printing to html
 
 ==0.7.2==
 

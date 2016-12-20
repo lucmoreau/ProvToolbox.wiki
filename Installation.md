@@ -28,33 +28,38 @@ Thanks to Satra (see https://github.com/lucmoreau/ProvToolbox/issues/44#issuecom
 
 
 # 3. Installing Binary Release
-Latest release `0.7.2`. Details from [[Releases]].
+Latest release `0.7.3`. 
+
+Details from [[Releases]].
 
 ## 3.1 RPM (Red-Hat Package Manager)  binary release
 
 ```
+rpm -U https://oss.sonatype.org/content/repositories/releases/org/openprovenance/prov/provconvert/0.7.3/provconvert-0.7.3-rpm.rpm
+```
+or
+```
 rpm -U https://repo1.maven.org/maven2/org/openprovenance/prov/provconvert/0.7.2/provconvert-0.7.2-rpm.rpm
 ```
-
-(note you may have to remove toolbox-0.7.1 if it was installed, as the name of the artifact has changed.)
 
 ## 3.2 Debian binary 
 
 ```
-wget https://repo1.maven.org/maven2/org/openprovenance/prov/provconvert/0.7.2/provconvert-0.7.2.deb
-dpkg --install provconvert-0.7.2.deb
+wget https://oss.sonatype.org/content/repositories/releases/org/openprovenance/prov/provconvert/0.7.3/provconvert-0.7.3.deb
+dpkg --install provconvert-0.7.3.deb
 
 ```
 
 ## 3.3 MacOS X installer  
 
-See http://openprovenance.org/java/installer/provconvert-0.7.2.dmg
+See http://openprovenance.org/java/installer/provconvert-0.7.3.dmg
 
 (Note that your setting should allow applications to be installed from anywhere.)
 
 ## 3.4 Other Platforms
 
 Otherwise, there is no installer per se, but there is a zip archive, containing a binary executable  `provconvert` in the bin/ subdirectory. The latest binary release can be found at:
+* https://oss.sonatype.org/content/repositories/releases/org/openprovenance/prov/provconvert/0.7.3/provconvert-0.7.3-release.zip
 * http://search.maven.org/remotecontent?filepath=org/openprovenance/prov/provconvert/0.7.2/provconvert-0.7.2-release.zip
 * http://search.maven.org/remotecontent?filepath=org/openprovenance/prov/toolbox/0.7.1/toolbox-0.7.1-release.zip
 * http://search.maven.org/remotecontent?filepath=org/openprovenance/prov/toolbox/0.7.0/toolbox-0.7.0-release.zip

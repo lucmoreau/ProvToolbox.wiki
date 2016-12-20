@@ -1,4 +1,8 @@
-==0.7.3-SNAPSHOT==
+==0.7.4-SNAPSHOT==
+
+* fixed some javadoc comments
+
+==0.7.3==
 
 * prov-model: in extension namespace, support for Qualified versions of alternate, specialization, membership, to allow summariser to annotate these relations with weight information. Serialization to xml and provn is work in progress, not supported in prov-json and prov-sql yet. No parsing yet.
 * prov-template: support for JSON bindings, bindings bean generator, new tutorials partial template extension. Support functionality in paper submission.

@@ -2,6 +2,7 @@
 
 * fixed some javadoc comments
 * prov-json: closing buffers when reading files
+* prov-xml: changed QualifiedNameUtils instance to be statically declared in QualifiedName
 
 ==0.7.3==
 

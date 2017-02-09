@@ -3,6 +3,8 @@
 * fixed some javadoc comments
 * prov-json: closing buffers when reading files
 * prov-xml: changed QualifiedNameUtils instance to be statically declared in QualifiedName
+* prov-n, prov-xml, prov-json: Escaping in qualified names: a couple of corner cases handled, and in particular, after gaining a better understanding of qualified name in prov-json
+* prov-n, prov-xml, prov-json: Escaping in strings.
 
 ==0.7.3==
 

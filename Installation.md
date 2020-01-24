@@ -11,6 +11,10 @@ docker run --name mongo0 -v $(HOME)/docker/mongo0:/data/db -p 27017:27017 -d mon
 ````
 docker run --name redis0 -v /Users/luc/docker/redis0:/data  -p 6379:6379 -d redis redis-server --appendonly yes
 ````
+* json-ld
+````
+gem install json-ld -v 3.0.2
+````
 
 On linux:
 * `rpm`: to create rpm files

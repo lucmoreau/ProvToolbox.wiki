@@ -1,4 +1,11 @@
-==0.8.1-SNAPSHOT==
+==0.9.1==
+* prov-model now contains a vanilla implementation of prov interfaces
+* new serialization (using jackson) to prov-json, prov-jsonld, prov-xml
+* prov-model-scala: alternate implementation of the prov data model in scala
+* refactoring of translator/template expansion service
+* storage component (used by service) to store prov documents in filesystem or mongodb
+* indexing of documents: in memory or using redis
+
 
 ==0.8.0 ==
 

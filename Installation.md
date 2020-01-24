@@ -10,7 +10,7 @@ docker run --name mongo0 -v $(HOME)/docker/mongo0:/data/db -p 27017:27017 -d mon
 * redis running on the default port. I run it in Docker with the following command.
 ````
 docker run --name redis0 -v /Users/luc/docker/redis0:/data  -p 6379:6379 -d redis redis-server --appendonly yes
-```
+````
 
 On linux:
 * `rpm`: to create rpm files

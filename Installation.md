@@ -37,29 +37,21 @@ Thanks to Satra (see https://github.com/lucmoreau/ProvToolbox/issues/44#issuecom
 
 
 # 3. Installing Binary Release
-Latest release `0.7.3`. 
+Latest release `0.9.1`. 
 
 Details from [[Releases]].
 
 ## 3.1 RPM (Red-Hat Package Manager)  binary release
 
 ```
-rpm -U https://oss.sonatype.org/content/repositories/releases/org/openprovenance/prov/provconvert/0.7.3/provconvert-0.7.3-rpm.rpm
+rpm -U https://repo1.maven.org/maven2/org/openprovenance/prov/provconvert/0.9.0/provconvert-0.9.0.rpm
 ```
-or
-```
-rpm -U https://repo1.maven.org/maven2/org/openprovenance/prov/provconvert/0.7.3/provconvert-0.7.3-rpm.rpm
-```
+
 
 ## 3.2 Debian binary 
 
 ```
-wget https://oss.sonatype.org/content/repositories/releases/org/openprovenance/prov/provconvert/0.7.3/provconvert-0.7.3.deb
-
-```
-or
-```
-wget https://repo1.maven.org/maven2/org/openprovenance/prov/provconvert/0.7.3/provconvert-0.7.3.deb
+wget https://repo1.maven.org/maven2/org/openprovenance/prov/provconvert/0.9.1/provconvert-0.9.1.deb
 ```
 followed by:
 ```
@@ -76,19 +68,13 @@ dpkg --install provconvert-0.7.3.deb
 ## 3.4 Other Platforms
 
 Otherwise, there is no installer per se, but there is a zip archive, containing a binary executable  `provconvert` in the bin/ subdirectory. The latest binary release can be found at:
-* https://oss.sonatype.org/content/repositories/releases/org/openprovenance/prov/provconvert/0.7.3/provconvert-0.7.3-release.zip
-* http://search.maven.org/remotecontent?filepath=org/openprovenance/prov/provconvert/0.7.3/provconvert-0.7.3-release.zip
-* http://search.maven.org/remotecontent?filepath=org/openprovenance/prov/provconvert/0.7.2/provconvert-0.7.2-release.zip
-* http://search.maven.org/remotecontent?filepath=org/openprovenance/prov/toolbox/0.7.1/toolbox-0.7.1-release.zip
-* http://search.maven.org/remotecontent?filepath=org/openprovenance/prov/toolbox/0.7.0/toolbox-0.7.0-release.zip
-* http://search.maven.org/remotecontent?filepath=org/openprovenance/prov/toolbox/0.6.2/toolbox-0.6.2-release.zip
-* http://search.maven.org/remotecontent?filepath=org/openprovenance/prov/toolbox/0.6.1/toolbox-0.6.1-release.zip
-* http://openprovenance.org/java/maven-releases/org/openprovenance/prov/toolbox/0.6.0/toolbox-0.6.0-release.zip
+* https://repo1.maven.org/maven2/org/openprovenance/prov/provconvert/0.9.1/provconvert-0.9.1-release.zip
+
 
 # 4. Online Service
 
 A service wrapping ProvToolbox and provconvert and offering a REST API to access the functionality
-* https://provenance.ecs.soton.ac.uk/validator/view/translator.html
+* https://openprovenance.org/services/view/translator
 
 # 5. Man pages
 

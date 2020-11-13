@@ -41,9 +41,8 @@ Thanks to Satra (see https://github.com/lucmoreau/ProvToolbox/issues/44#issuecom
 
 
 # 3. Installing Binary Release
-Latest release `0.9.5`. 
 
-Details from [[Releases]].
+Examples below assume latest release `0.9.5`, see also [[Releases]].
 
 ## 3.1 RPM (Red-Hat Package Manager)  binary release
 

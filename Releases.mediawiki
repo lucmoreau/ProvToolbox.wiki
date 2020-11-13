@@ -1,13 +1,13 @@
-See also GitHub releases <https://github.com/lucmoreau/ProvToolbox/releases>
+See also GitHub releases https://github.com/lucmoreau/ProvToolbox/releases
 
 ==0.9.5==
-_TODO: changelog_
+* TODO: changelog
 
 ==0.9.4==
-_TODO: changelog_
+* TODO: changelog
 
 ==0.9.3==
-_TODO: changelog_
+* TODO: changelog
 
 ==0.9.2==
 * multi-threading issue with jedis

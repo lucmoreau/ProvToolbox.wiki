@@ -41,7 +41,7 @@ Thanks to Satra (see https://github.com/lucmoreau/ProvToolbox/issues/44#issuecom
 
 
 # 3. Installing Binary Release
-Latest release `0.9.1`. 
+Latest release `0.9.5`. 
 
 Details from [[Releases]].
 

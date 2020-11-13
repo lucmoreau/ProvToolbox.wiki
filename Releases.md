@@ -1,4 +1,4 @@
-See also <https://github.com/lucmoreau/ProvToolbox/releases>
+See also GitHub releases <https://github.com/lucmoreau/ProvToolbox/releases>
 
 ==0.9.5==
 _TODO: changelog_

@@ -1,4 +1,4 @@
-# 1. Requirements
+# 1. Build Requirements
 To build ProvToolbox, you need the following to be available in your executable PATH:
 * `xmllint`: the xmllint, xml schema validator, needs to be in the path for prov-xml to compile
 * `dot`: the dot executable (graphviz) needs to be in the path for prov-dot to compile
@@ -42,7 +42,7 @@ Thanks to Satra (see https://github.com/lucmoreau/ProvToolbox/issues/44#issuecom
 
 # 3. Installing Binary Release
 
-Examples below assume latest release `0.9.5`, see also [[Releases]].
+Examples below assume release `0.9.5`, see also [[Releases]].
 
 ## 3.1 RPM (Red-Hat Package Manager)  binary release
 
@@ -64,6 +64,10 @@ dpkg --install provconvert-0.9.5.deb
 
 ## 3.3 MacOS X installer  
 
+**Note**: The below installers are unfortunately outdated. See instead [Installing ProvToolbox on macOS](https://practicalprovenance.wordpress.com/2020/12/08/installing-provtoolbox-on-macos/) which includes instructions for installing OpenJDK and Graphviz.
+
+Previous versions:
+
 * http://openprovenance.org/java/installer/provconvert-0.7.3.dmg
 * http://openprovenance.org/java/installer/provconvert-0.7.2.dmg
 
@@ -76,6 +80,9 @@ _TODO: Update dmg to 0.9.5_
 Otherwise, there is no installer per se, but there is a zip archive, containing a binary executable  `provconvert` in the bin/ subdirectory. The latest binary release can be found at:
 * https://repo1.maven.org/maven2/org/openprovenance/prov/provconvert/0.9.5/provconvert-0.9.5-release.zip
 
+## 3.5 Windows
+
+While installation on Windows is not yet officially supported ([#166](https://github.com/lucmoreau/ProvToolbox/pull/166)), a guide to [installing ProvToolbox in Windows](https://practicalprovenance.wordpress.com/2020/12/02/installing-provtoolbox-in-windows/) details the steps required, including installation of OpenJDK and Graphviz.
 
 # 4. Online Service
 

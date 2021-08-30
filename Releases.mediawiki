@@ -1,5 +1,9 @@
 See also GitHub releases https://github.com/lucmoreau/ProvToolbox/releases
 
+==0.9.15==
+* support for qualified specialization/alternate/membership in prov-json
+* prov-template-compiler: conditional link tmpl:if='var:xxx' (currently for invalidation only)
+
 ==0.9.5==
 * TODO: changelog
 

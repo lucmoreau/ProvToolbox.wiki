@@ -4,7 +4,7 @@ See also GitHub releases https://github.com/lucmoreau/ProvToolbox/releases
 * prov-n: support for qualified specialization/alternate/membership in prov-n parser with provext: namespace prefix
 * prov-template-compiler: conditional link tmpl:if='var:xxx' (support for hadMember)
 * prov-template-compiler: fixed script generation (class path definition)
-* removed dependency CamelCase (apache instead of google, as it was already present)
+* removed dependency CamelCase (apache common text instead of google guava, as it was already present)
 
 ==0.9.15==
 * support for qualified specialization/alternate/membership in prov-json

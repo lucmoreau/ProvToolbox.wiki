@@ -1,5 +1,10 @@
 See also GitHub releases https://github.com/lucmoreau/ProvToolbox/releases
 
+==0.9.16==
+* prov-n: support for qualified specialization/alternate/membership in prov-n parser with provext: namespace prefix
+* prov-template-compiler: conditional link tmpl:if='var:xxx' (support for hadMember)
+* prov-template-compiler: fixed script generation (class path definition)
+
 ==0.9.15==
 * support for qualified specialization/alternate/membership in prov-json
 * prov-template-compiler: conditional link tmpl:if='var:xxx' (currently for invalidation only)

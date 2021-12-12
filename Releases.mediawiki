@@ -1,5 +1,10 @@
 See also GitHub releases https://github.com/lucmoreau/ProvToolbox/releases
 
+==0.9.17==
+* upgraded to log4j 2.15.0 (following log4shell vulnerability)
+* prov-template-compiler: support for type inference (variation of provenance kernel approach for templates)
+
+
 ==0.9.16==
 * prov-n: support for qualified specialization/alternate/membership in prov-n parser with provext: namespace prefix
 * prov-template-compiler: conditional link tmpl:if='var:xxx' (support for hadMember)

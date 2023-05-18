@@ -42,12 +42,12 @@ Thanks to Satra (see https://github.com/lucmoreau/ProvToolbox/issues/44#issuecom
 
 # 3. Installing Binary Release
 
-Examples below assume release `0.9.5`, see also [[Releases]].
+Examples below assume release `0.9.29`, see also [[Releases]].
 
 ## 3.1 RPM (Red-Hat Package Manager)  binary release
 
 ```
-rpm -U https://repo1.maven.org/maven2/org/openprovenance/prov/provconvert/0.9.0/provconvert-0.9.0.rpm
+rpm -U https://repo1.maven.org/maven2/org/openprovenance/prov/provconvert/0.9.29/provconvert-0.9.29.rpm
 ```
 
 _(TODO: Update RPM to 0.9.5)_
@@ -55,30 +55,23 @@ _(TODO: Update RPM to 0.9.5)_
 ## 3.2 Debian binary 
 
 ```
-wget https://repo1.maven.org/maven2/org/openprovenance/prov/provconvert/0.9.5/provconvert-0.9.5.deb
+wget https://repo1.maven.org/maven2/org/openprovenance/prov/provconvert/0.9.29/provconvert-0.9.29.deb
 ```
 followed by:
 ```
-dpkg --install provconvert-0.9.5.deb
+dpkg --install provconvert-0.9.29.deb
 ```
 
 ## 3.3 MacOS X installer  
 
-**Note**: The below installers are unfortunately outdated. See instead [Installing ProvToolbox on macOS](https://practicalprovenance.wordpress.com/2020/12/08/installing-provtoolbox-on-macos/) which includes instructions for installing OpenJDK and Graphviz.
+no longer supported
 
-Previous versions:
 
-* http://openprovenance.org/java/installer/provconvert-0.7.3.dmg
-* http://openprovenance.org/java/installer/provconvert-0.7.2.dmg
-
-(Note that your setting should allow applications to be installed from anywhere.)
-
-_TODO: Update dmg to 0.9.5_
 
 ## 3.4 Other Platforms
 
 Otherwise, there is no installer per se, but there is a zip archive, containing a binary executable  `provconvert` in the bin/ subdirectory. The latest binary release can be found at:
-* https://repo1.maven.org/maven2/org/openprovenance/prov/provconvert/0.9.5/provconvert-0.9.5-release.zip
+* https://repo1.maven.org/maven2/org/openprovenance/prov/provconvert/0.9.29/provconvert-0.9.29-release.zip
 
 ## 3.5 Windows
 
@@ -105,24 +98,20 @@ For desired version use the equivalent of the below in your `pom.xml`:
     <dependency>
       <groupId>org.openprovenance.prov</groupId>
       <artifactId>prov-model</artifactId>
-      <version>0.9.5</version>
+      <version>0.9.29</version>
     </dependency>
     <dependency>
       <groupId>org.openprovenance.prov</groupId>
       <artifactId>prov-interop</artifactId>
-      <version>0.9.5</version>
+      <version>0.9.29</version>
     </dependency>
   </dependencies>
 ```
 
 # 7. Javadoc
 
-* http://openprovenance.org/java/site/0_7_2/apidocs/
-* http://openprovenance.org/java/site/0_7_1/apidocs/
-* http://openprovenance.org/java/site/0_7_0/apidocs/
-* http://openprovenance.org/java/site/0_6_2/apidocs/
+* https://javadoc.io/doc/org.openprovenance.prov/prov-model/latest/index.html
 
-_TODO: Update javadocs for 0.8.x, 0.9.x_
 
 # 8. Key Dependencies
 * For the XML representation, ProvToolbox relies on JAXB converting beans to xml and vice-versa.

@@ -28,13 +28,11 @@ See also GitHub releases https://github.com/lucmoreau/ProvToolbox/releases
   * upgraded webjar dependencies, html filtered according to versions in pom.xml
 * docker image with tomcat 10 and docker compose
 
-
 ==1.0.0==
 * Bumped up versions for many dependencies
 * Final distribution of ProvToolbox with all its modules
 * No intention to keep on maintaining all these modules as some are outdated and not properly tested.
 * Future development will be on 2.0.0 ....
-
 
 ==0.9.... to 0.9.31==
 * prov-template-compiler: mostly bug fixes and minor improvement

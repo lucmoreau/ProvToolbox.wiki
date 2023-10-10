@@ -75,7 +75,7 @@ Otherwise, there is no installer per se, but there is a zip archive, containing 
 
 ## 3.5 Windows
 
-While installation on Windows is not yet officially supported ([#166](https://github.com/lucmoreau/ProvToolbox/pull/166)), a guide to [installing ProvToolbox in Windows](https://practicalprovenance.wordpress.com/2020/12/02/installing-provtoolbox-in-windows/) details the steps required, including installation of OpenJDK and Graphviz.
+While installation on Windows is not yet officially supported ([#166](https://github.com/lucmoreau/ProvToolbox/pull/166)), a guide to [installing ProvToolbox in Windows](https://s11.no/2020/prov/installing-provtoolbox-in-windows/) details the steps required, including installation of OpenJDK and Graphviz.
 
 # 4. Online Service
 

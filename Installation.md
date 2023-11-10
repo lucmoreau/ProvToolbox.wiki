@@ -42,7 +42,7 @@ Thanks to Satra (see https://github.com/lucmoreau/ProvToolbox/issues/44#issuecom
 
 # 3. Installing Binary Release
 
-Examples below assume release `0.9.29`, see also [[Releases]].
+Examples below assume release `0.9.29`, see also [[[Releases](https://github.com/lucmoreau/ProvToolbox/blob/master/RELEASES.md)]].
 
 ## 3.1 RPM (Red-Hat Package Manager)  binary release
 

@@ -24,7 +24,7 @@ The Travis configuration file lists explicit dependencies for a successful build
 
 # 2. Building from source
 
-To install from source, you need to checkout the source code and compile.
+To install from source, you need to checkout the source code and compile it as follows.
 
 ProvToolbox compiles with the recent versions of JDK 21 and 22. However, the template compiler relies on jsweet, a transpiler to generate TypeScript and Javascript libraries, which necessitates a much older version of the JDK.   
 

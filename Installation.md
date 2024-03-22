@@ -24,8 +24,14 @@ The Travis configuration file lists explicit dependencies for a successful build
 
 # 2. Building from source
 
-To install from source, you need to checkout the source code and compile, by running
-`mvn clean install`. 
+To install from source, you need to checkout the source code and compile.
+
+ProvToolbox compiles with the recent versions of JDK 21 and 22. However, the template compiler relies on jsweet, a transpiler to generate TypeScript and Javascript libraries, which necessitates a much older version of the JDK.   
+
+ProvToolbox can then be built with the following command, which explicitly passes a path to a JDK 12.
+
+`mvn -Djava12.home=/usr/local/java/jdk-12.0.1.jdk/Contents/Home/ clean install`.
+
 
 ## 2.1 Building on MacOSX
 
